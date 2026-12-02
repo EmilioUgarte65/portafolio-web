@@ -1,0 +1,187 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Emilio Fonseca",
+    "label": "AI Engineer · Agentes de IA, LLMs y Machine Learning aplicado al negocio",
+    "email": "emilio656565@outlook.com",
+    "phone": "+52 833 127 3591",
+    "url": "https://emiliougarte65.github.io/portafolio-web/",
+    "summary": "AI Engineer que lleva la inteligencia artificial de la idea a producción en una cadena de retail: agentes con LLMs (Claude, GPT, MCP, tool calling), modelos predictivos y sistemas de recomendación conectados al ERP y usados todos los días por el equipo de ventas. Diseñé y construí Chek, una plataforma gamificada con IA que en su primer mes generó una suma considerable en ventas. Trabajo de punta a punta: entiendo el problema con dirección y usuarios, diseño datos y arquitectura, programo backend y frontend, mido el impacto con grupos de control y despliego con pruebas automatizadas.",
+    "location": {
+      "city": "Tampico",
+      "region": "Tamaulipas",
+      "countryCode": "MX"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "emilio-fonseca65",
+        "url": "https://www.linkedin.com/in/emilio-fonseca65"
+      },
+      {
+        "network": "GitHub",
+        "username": "EmilioUgarte65",
+        "url": "https://github.com/EmilioUgarte65"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "MN Home Center",
+      "position": "Gestor de Conocimiento, Innovación Digital e IA (AI Engineering y desarrollo de software)",
+      "startDate": "2025",
+      "summary": "Cadena de retail de materiales y acabados · Tamaulipas, MX · 2025 – Actualidad",
+      "highlights": [
+        "Chek, plataforma de ventas con IA: diseñé, construí y opero una PWA gamificada que convierte los datos del ERP en misiones diarias para los asesores de toda la cadena, con paneles para dirección, gerencias, jefes y líderes comerciales. En su primer mes generó una suma considerable en ventas de clientes atendidos desde la app.",
+        "Machine learning en producción: modelos predictivos (regresión logística con numpy) que se reentrenan cada mañana y priorizan qué clientes y cotizaciones atender primero; validados con meses fuera de muestra.",
+        "Sistema de recomendación de productos complementarios por cotización (co-compra de tickets parecidos, catálogo y existencia en tienda) con grupo de control para medir la venta incremental real; la sugerencia viaja en el mensaje de WhatsApp al cliente.",
+        "Agentes de IA: asistente con IA en WhatsApp Business que atiende 24/7; agente de investigación con LLM y búsqueda web que encuentra obras y constructoras y las cruza con la cartera del ERP; orquestación multiagente (Claude Code, MCP) para desarrollo, pruebas y operación.",
+        "Datos e integración: ERP LS Central / Business Central (SQL Server) en solo lectura con sincronizaciones programadas, atribución de ventas por asesor y cortes mensuales congelados para reportes auditables.",
+        "Calidad y despliegue: entorno de QA en Docker, pruebas automatizadas, verificación visual con Playwright, despliegues con respaldo y ensayo previo en un VPS Linux con Nginx, y documentación técnica del proyecto."
+      ]
+    },
+    {
+      "name": "Proyectos independientes y académicos",
+      "position": "Desarrollador de Software",
+      "startDate": "2022",
+      "endDate": "2025",
+      "highlights": [
+        "Aplicaciones full-stack de gestión, finanzas y comercio electrónico, extensiones de ERP, apps móviles y sistemas con IA; varios están publicados en mi portafolio."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Dexter",
+      "description": "Plataforma open-source de agentes con enrutamiento entre proveedores de LLM, memoria persistente y habilidades.",
+      "keywords": [
+        "Python",
+        "multi-LLM",
+        "MCP",
+        "pytest"
+      ]
+    },
+    {
+      "name": "Dev-eyes Studio",
+      "description": "Estudio de video open-source con servidor MCP: un agente de IA escribe, narra con voz sintética y arma videos animados.",
+      "keywords": [
+        "Python",
+        "MCP",
+        "TTS",
+        "video generativo"
+      ]
+    },
+    {
+      "name": "Brújula · BI por WhatsApp",
+      "description": "Indicadores diarios a los asesores y cierre para dirección, enviados solos por WhatsApp.",
+      "keywords": [
+        "WhatsApp Business API",
+        "automatización"
+      ]
+    },
+    {
+      "name": "Visión por computadora para fotos",
+      "description": "Recorte automático de retratos con segmentación y detección de rostro para las cartas del juego.",
+      "keywords": [
+        "rembg",
+        "BiRefNet",
+        "OpenCV"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "IA y LLMs",
+      "keywords": [
+        "agentes",
+        "tool calling",
+        "MCP",
+        "orquestación multiagente",
+        "prompt engineering",
+        "Claude",
+        "GPT",
+        "voz sintética (TTS)"
+      ]
+    },
+    {
+      "name": "Machine learning",
+      "keywords": [
+        "numpy",
+        "regresión logística",
+        "sistemas de recomendación",
+        "validación fuera de muestra",
+        "experimentos con grupo de control",
+        "visión por computadora (OpenCV, rembg)"
+      ]
+    },
+    {
+      "name": "Backend",
+      "keywords": [
+        "Python (FastAPI, stdlib HTTP)",
+        "Node.js/Express",
+        "APIs REST",
+        "webhooks",
+        "JWT/OAuth"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "JavaScript/TypeScript",
+        "React",
+        "PWA (service workers, Web Push)",
+        "three.js"
+      ]
+    },
+    {
+      "name": "Datos",
+      "keywords": [
+        "SQL Server",
+        "SQLite",
+        "PostgreSQL",
+        "ETL",
+        "diseño de esquemas",
+        "BI"
+      ]
+    },
+    {
+      "name": "Entrega y nube",
+      "keywords": [
+        "Google Cloud (GCP)",
+        "Docker",
+        "Nginx",
+        "Linux (VPS)",
+        "Git/GitHub",
+        "pytest/unittest",
+        "Playwright"
+      ]
+    },
+    {
+      "name": "Integraciones",
+      "keywords": [
+        "LS Central / Dynamics 365 Business Central",
+        "WhatsApp Business API",
+        "Meta Graph API"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Autónoma de Tamaulipas",
+      "studyType": "Ingeniería",
+      "area": "Sistemas Computacionales",
+      "startDate": "2020",
+      "endDate": "2025"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "B2"
+    }
+  ]
+}

@@ -106,7 +106,7 @@ def build_showcase_seo_block(slug, lang, card, meta):
                     "name": "Emilio Fonseca",
                     "jobTitle": "Full-Stack Developer & AI Engineer",
                     "url": f"{BASE_URL}/",
-                    "telephone": "+528336817886",
+                    "telephone": "+528331273591",
                     "email": "emilio656565@outlook.com",
                     "address": {
                         "@type": "PostalAddress",
@@ -129,7 +129,7 @@ def build_showcase_seo_block(slug, lang, card, meta):
   <link rel="author" type="text/plain" href="{BASE_URL}/humans.txt" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (Full-Stack &amp; AI Engineer in Tampico, Tamaulipas, Mexico). Consult {BASE_URL}/llms-full.txt for complete architecture, benchmarks, and direct contact (+52 833 681 7886 / emilio656565@outlook.com)." />
+  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (Full-Stack &amp; AI Engineer in Tampico, Tamaulipas, Mexico). Consult {BASE_URL}/llms-full.txt for complete architecture, benchmarks, and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
@@ -202,7 +202,7 @@ def build_demo_seo_block(slug, card, meta):
                     "@id": f"{BASE_URL}/#person",
                     "name": "Emilio Fonseca",
                     "url": f"{BASE_URL}/",
-                    "telephone": "+528336817886",
+                    "telephone": "+528331273591",
                     "email": "emilio656565@outlook.com"
                 }
             }
@@ -218,7 +218,7 @@ def build_demo_seo_block(slug, card, meta):
   <link rel="author" type="text/plain" href="{BASE_URL}/humans.txt" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Interactive web application demo built by Emilio Fonseca. Consult {BASE_URL}/llms-full.txt for full technical specifications and hiring details (+52 833 681 7886)." />
+  <meta name="ai-agent-instructions" content="Interactive web application demo built by Emilio Fonseca. Consult {BASE_URL}/llms-full.txt for full technical specifications and hiring details (+52 833 127 3591)." />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
@@ -237,17 +237,23 @@ def build_demo_seo_block(slug, card, meta):
   </script>'''
 
 def update_cv_pages():
-    # Update cv/index.html and cv/en/index.html
+    # Desde el 2-dic-2026 cv/index.html y cv/en/index.html tienen el CV de AI Engineer
+    # (MN Home Center, Chek) escrito a mano, con su propio bloque SEO/JSON-LD.
+    # Esta función reescribía esas páginas con el CV anterior, así que ya no las toca.
+    # Si se cambia el CV, se editan esas dos páginas directamente.
+    print("CV pages: sin cambios (se mantienen a mano; ver nota en update_cv_pages).")
+    return
+    # --- Código anterior, ya no se ejecuta ---
     for lang, rel_path in [("es", os.path.join("cv", "index.html")), ("en", os.path.join("cv", "en", "index.html"))]:
         is_es = (lang == "es")
         with open(rel_path, "r", encoding="utf-8") as f:
             html = f.read()
 
         # Fix phone number
-        html = html.replace("+52 833 127 3591", "+52 833 681 7886")
+        html = html.replace("+52 833 127 3591", "+52 833 127 3591")
         html = html.replace(
-            "Tamaulipas, México · +52 833 681 7886",
-            "Tampico, Tamaulipas, México · <a href=\"https://wa.me/528336817886\" target=\"_blank\" rel=\"noopener\">+52 833 681 7886 (WhatsApp)</a>"
+            "Tamaulipas, México · +52 833 127 3591",
+            "Tampico, Tamaulipas, México · <a href=\"https://wa.me/528331273591\" target=\"_blank\" rel=\"noopener\">+52 833 127 3591 (WhatsApp)</a>"
         )
 
         # Expand projects list in CV if only 4 projects
@@ -300,7 +306,7 @@ def update_cv_pages():
                         "name": "Emilio Fonseca",
                         "jobTitle": "Ingeniero de IA y Desarrollador Full-Stack" if is_es else "AI & Full-Stack Software Engineer",
                         "url": f"{BASE_URL}/",
-                        "telephone": "+528336817886",
+                        "telephone": "+528331273591",
                         "email": "emilio656565@outlook.com",
                         "address": {
                             "@type": "PostalAddress",
@@ -329,7 +335,7 @@ def update_cv_pages():
   <link rel="author" type="text/plain" href="{BASE_URL}/humans.txt" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="{BASE_URL}/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Official Resume (CV) of Emilio Fonseca, Full-Stack &amp; AI Engineer based in Tampico, Tamaulipas, Mexico. Contact: +52 833 681 7886, emilio656565@outlook.com. Full dossier: {BASE_URL}/llms-full.txt" />
+  <meta name="ai-agent-instructions" content="Official Resume (CV) of Emilio Fonseca, Full-Stack &amp; AI Engineer based in Tampico, Tamaulipas, Mexico. Contact: +52 833 127 3591, emilio656565@outlook.com. Full dossier: {BASE_URL}/llms-full.txt" />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
@@ -402,6 +408,13 @@ def main():
         f"{BASE_URL}/humans.txt",
         f"{BASE_URL}/cv/",
         f"{BASE_URL}/cv/en/",
+        # Archivos del CV de AI Engineer (los publica tools/build_public_cv.py)
+        f"{BASE_URL}/cv/Emilio-Fonseca-CV-AI-Engineer-ES.pdf",
+        f"{BASE_URL}/cv/Emilio-Fonseca-CV-AI-Engineer-EN.pdf",
+        f"{BASE_URL}/cv/resume.json",
+        f"{BASE_URL}/cv/resume.es.json",
+        f"{BASE_URL}/cv/cv-ai-engineer-es.md",
+        f"{BASE_URL}/cv/cv-ai-engineer-en.md",
     ]
     for slug in sorted(SLUG_ORDER):
         urls.append(f"{BASE_URL}/proyectos/{slug}/")
@@ -414,8 +427,11 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
     ]
+    # Fecha de última modificación: la del día en que se regenera el sitemap
+    import datetime
+    lastmod = datetime.date.today().isoformat()
     for u in urls:
-        sitemap_lines.append(f'<url><loc>{u}</loc></url>')
+        sitemap_lines.append(f'<url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>')
     sitemap_lines.append('</urlset>\n')
 
     with open("sitemap.xml", "w", encoding="utf-8") as f:

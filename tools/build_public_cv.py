@@ -1,58 +1,68 @@
-"""CV público sin identificación de empleadores ni datos de sus operaciones."""
+"""Publica en cv/ el CV de AI Engineer (2-dic-2026).
+
+IMPORTANTE: desde el 2-dic-2026 este script YA NO genera el CV anónimo con ReportLab
+(«Organización privada»). Ese generador viejo sigue en el historial de git. Ahora solo
+COPIA el CV de AI Engineer, que es la fuente de verdad y vive fuera del repo en
+  ../CV-AI-Engineer-2026-12-02/   (carpeta hermana de portafolio-web)
+y deja en cv/:
+  - Emilio-Fonseca-CV-AI-Engineer-ES.pdf / -EN.pdf   (rutas nuevas)
+  - Emilio-Fonseca-CV-ES.pdf, -EN.pdf, -ES-modern.pdf, -EN-modern.pdf y _new.pdf (ES)
+    (rutas públicas viejas: así los enlaces antiguos reciben el CV nuevo)
+  - resume.json (EN) y resume.es.json (ES)           (JSON Resume)
+  - cv-ai-engineer-es.md / -en.md                    (perfil completo + FAQ de reclutadores,
+    tomado del adjunto «-perfil-completo.md» que viene dentro de cada PDF)
+
+Si se genera un CV nuevo, cambia CV_DIR o pásalo como primer argumento:
+  python tools/build_public_cv.py "C:/ruta/a/CV-AI-Engineer-AAAA-MM-DD"
+Las páginas cv/index.html y cv/en/index.html se editan a mano (no las toca este script).
+"""
 from pathlib import Path
+import json
+import shutil
 import sys
-sys.path.insert(0,str(Path.home()/'AppData/Local/Temp/cv-ia-fullstack-reportlab'))
-from reportlab.platypus import SimpleDocTemplate,Paragraph,Table,TableStyle,Flowable
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.colors import HexColor
-import fitz
 
-ROOT=Path(__file__).resolve().parents[1]
-for name,file in [('PublicGeorgia','georgia.ttf'),('PublicGeorgia-Bold','georgiab.ttf'),('PublicGeorgia-Italic','georgiai.ttf')]:pdfmetrics.registerFont(TTFont(name,str(Path('C:/Windows/Fonts')/file)))
-pdfmetrics.registerFontFamily('PublicGeorgia',normal='PublicGeorgia',bold='PublicGeorgia-Bold',italic='PublicGeorgia-Italic',boldItalic='PublicGeorgia-Bold')
-style=ParagraphStyle('body',fontName='PublicGeorgia',fontSize=8.7,leading=11,spaceAfter=4,textColor=HexColor('#111'))
-bold=ParagraphStyle('bold',parent=style,fontName='PublicGeorgia-Bold',spaceBefore=5,keepWithNext=True)
-sub=ParagraphStyle('sub',parent=style,fontName='PublicGeorgia-Italic',fontSize=8,leading=10,keepWithNext=True)
-class Heading(Flowable):
-    def __init__(self,text):super().__init__();self.text=text;self.height=23;self.keepWithNext=True
-    def wrap(self,w,h):self.width=w;return w,self.height
-    def draw(self):
-        self.canv.setFont('PublicGeorgia-Bold',9);self.canv.drawString(0,6,self.text);self.canv.setLineWidth(.45);self.canv.line(0,2,self.width,2)
+import fitz  # PyMuPDF: lee los adjuntos incrustados en el PDF
 
-for lang in [0,1]:
-    es=lang==0
-    title='Ingeniero de IA y Desarrollo Full-Stack' if es else 'AI & Full-Stack Engineer'
-    parts=[Paragraph('EMILIO FONSECA',ParagraphStyle('name',parent=bold,fontSize=18,leading=22,alignment=1)),Paragraph(title,ParagraphStyle('role',parent=bold,alignment=1,fontSize=10,leading=14)),Paragraph('Tamaulipas, México | +52 833 127 3591 | <a href="mailto:emilio656565@outlook.com">emilio656565@outlook.com</a>',ParagraphStyle('contact',parent=style,alignment=1,fontSize=8,leading=12)),Paragraph('<a href="https://www.linkedin.com/in/emilio-fonseca65">linkedin.com/in/emilio-fonseca65</a> | <a href="https://github.com/EmilioUgarte65">github.com/EmilioUgarte65</a>',ParagraphStyle('links',parent=style,alignment=1,fontSize=8,leading=12))]
-    def heading(a,b):parts.append(Heading(a if es else b))
-    def p(a,b,sty=style):parts.append(Paragraph(a if es else b,sty))
-    heading('PERFIL','PROFILE')
-    p('Desarrollador especializado en <b>IA generativa, agentes y aplicaciones full-stack</b>. Construyo interfaces con React y servicios con Python y Node.js; integro APIs, herramientas y datos para automatizar procesos y crear productos útiles.','Developer focused on <b>generative AI, agents and full-stack applications</b>. I build React interfaces and Python/Node.js services, integrating APIs, tools and data to automate processes and create useful products.')
-    heading('EXPERIENCIA','EXPERIENCE')
-    p('Gestión del conocimiento, innovación digital e IA','Knowledge management, digital innovation and AI',bold)
-    p('Organización privada | 2025 - Actualidad','Private organization | 2025 - Present',sub)
-    p('• Desarrollé aplicaciones, servicios y automatizaciones para conectar procesos e información.','• Developed applications, services and automation to connect processes and information.')
-    p('• Integré agentes de IA con herramientas, memoria conversacional y sistemas empresariales.','• Integrated AI agents with tools, conversational memory and business systems.')
-    p('• Construí interfaces, APIs REST y reportes con control de acceso y documentación.','• Built interfaces, REST APIs and reports with access control and documentation.')
-    p('Desarrollo independiente y académico | 2023 - 2025','Independent and academic development | 2023 - 2025',bold)
-    p('Aplicaciones de gestión, finanzas, comercio electrónico y experimentos con IA, además de proyectos móviles e interactivos.','Management, finance and e-commerce applications, AI experiments and mobile/interactive projects.')
-    heading('PROYECTOS RELEVANTES','SELECTED PROJECTS')
-    projects=[('Web Studio','Python · FastAPI · OpenAI / Claude · FFmpeg','Editor web local que convierte instrucciones en planes de edición, con línea de tiempo, subtítulos y exportación de video.','Local web editor that turns instructions into editing plans, with a timeline, subtitles and video export.'),('Nexo','React · Node.js · LLMs · APIs REST · SQL','Asistentes y CRM con herramientas, memoria y flujos para coordinar atención y gestión de clientes.','Assistants and CRM with tools, memory and workflows to coordinate support and customer management.'),('Vértice','React · TypeScript · FastAPI · PostgreSQL · Docker','Aplicación para proyectos, presupuestos y solicitudes de pago, con autenticación, migraciones y trabajo offline.','An application for projects, budgets and payment requests, with authentication, migrations and offline work.'),('Dexter','Python · MCP · Multi-LLM · Ollama','Integración y extensión de un ecosistema open-source de agentes con habilidades, memoria persistente y enrutamiento de proveedores.','Integration and extension of an open-source agent ecosystem with skills, persistent memory and provider routing.')]
-    for name,stack,a,b in projects:
-        parts.extend([Paragraph(name,bold),Paragraph(stack,sub),Paragraph(a if es else b,style)])
-    heading('HABILIDADES TÉCNICAS','TECHNICAL SKILLS')
-    p('<b>Frontend:</b> React, TypeScript, JavaScript, HTML/CSS, PWA. <b>Backend:</b> Python, FastAPI, Node.js, Express, APIs REST. <b>Datos:</b> PostgreSQL, SQL Server, SQLite, Firebase. <b>IA y entrega:</b> OpenAI, Claude, tool calling, MCP, Docker, Git.','<b>Frontend:</b> React, TypeScript, JavaScript, HTML/CSS, PWA. <b>Backend:</b> Python, FastAPI, Node.js, Express, REST APIs. <b>Data:</b> PostgreSQL, SQL Server, SQLite, Firebase. <b>AI & delivery:</b> OpenAI, Claude, tool calling, MCP, Docker, Git.')
-    heading('EDUCACIÓN E IDIOMAS','EDUCATION & LANGUAGES')
-    p('<b>Ingeniería en Sistemas Computacionales</b> | Universidad Autónoma de Tamaulipas | 2020 - 2025','<b>Computer Systems Engineering</b> | Universidad Autónoma de Tamaulipas | 2020 - 2025')
-    p('Español nativo · Inglés B2','Spanish native · English B2')
-    p('Portafolio: <a href="https://emiliougarte65.github.io/portafolio-web/">emiliougarte65.github.io/portafolio-web</a>','Portfolio: <a href="https://emiliougarte65.github.io/portafolio-web/en/">emiliougarte65.github.io/portafolio-web/en/</a>')
-    target=ROOT/'cv'/('Emilio-Fonseca-CV-ES.pdf' if es else 'Emilio-Fonseca-CV-EN.pdf')
-    SimpleDocTemplate(str(target),pagesize=(612,792),leftMargin=43,rightMargin=43,topMargin=26,bottomMargin=32,title='Emilio Fonseca · '+title,author='Emilio Fonseca',subject='CV público / Public CV').build(parts)
-    with fitz.open(target) as pdf:
-        if len(pdf)!=1:raise RuntimeError('El CV público debe ocupar una página.')
-        preview=ROOT.parent/'CV-IA-Full-Stack-2026-10-14/tmp/pdfs'/('cv-publico-es.png' if es else 'cv-publico-en.png')
-        pdf[0].get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(preview)
-    (ROOT/'cv'/('Emilio-Fonseca-CV-ES-modern.pdf' if es else 'Emilio-Fonseca-CV-EN-modern.pdf')).write_bytes(target.read_bytes())
-(ROOT/'cv/_new.pdf').write_bytes((ROOT/'cv/Emilio-Fonseca-CV-ES.pdf').read_bytes())
-print('CV públicos generados: español, inglés y tres rutas compatibles.')
+ROOT = Path(__file__).resolve().parents[1]
+CV_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / 'CV-AI-Engineer-2026-12-02'
+BASE = 'CV-Emilio-Fonseca-AI-Engineer'
+OUT = ROOT / 'cv'
+
+# Destinos de cada PDF dentro de cv/
+PDF_TARGETS = {
+    'ES': ['Emilio-Fonseca-CV-AI-Engineer-ES.pdf', 'Emilio-Fonseca-CV-ES.pdf',
+           'Emilio-Fonseca-CV-ES-modern.pdf', '_new.pdf'],
+    'EN': ['Emilio-Fonseca-CV-AI-Engineer-EN.pdf', 'Emilio-Fonseca-CV-EN.pdf',
+           'Emilio-Fonseca-CV-EN-modern.pdf'],
+}
+JSON_TARGETS = {'ES': 'resume.es.json', 'EN': 'resume.json'}
+MD_TARGETS = {'ES': 'cv-ai-engineer-es.md', 'EN': 'cv-ai-engineer-en.md'}
+# Correcciones de traducción que trae el adjunto en inglés
+MD_FIXES = {'EN': [('reconocimiento de voz · Android/TV', 'voice recognition · Android/TV')]}
+
+
+def main():
+    if not CV_DIR.is_dir():
+        raise SystemExit(f'No encuentro la carpeta del CV: {CV_DIR}')
+    for lang in ('ES', 'EN'):
+        pdf = CV_DIR / f'{BASE}-{lang}.pdf'
+        with fitz.open(pdf) as doc:
+            if len(doc) != 1:
+                raise RuntimeError(f'{pdf.name} debe ocupar una página.')
+            name = f'{BASE}-{lang}-perfil-completo.md'
+            if name not in doc.embfile_names():
+                raise RuntimeError(f'{pdf.name} no trae el adjunto {name}.')
+            md = doc.embfile_get(name).decode('utf-8')
+        for target in PDF_TARGETS[lang]:
+            shutil.copyfile(pdf, OUT / target)
+        for old, new in MD_FIXES.get(lang, []):
+            md = md.replace(old, new)
+        (OUT / MD_TARGETS[lang]).write_text(md, encoding='utf-8', newline='\n')
+        data = json.loads((CV_DIR / f'{BASE}-{lang}.json').read_text(encoding='utf-8'))
+        (OUT / JSON_TARGETS[lang]).write_text(
+            json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    print('CV de AI Engineer publicado en cv/: PDFs (rutas nuevas y viejas), JSON Resume y Markdown.')
+
+
+if __name__ == '__main__':
+    main()

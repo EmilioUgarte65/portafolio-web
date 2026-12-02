@@ -1,8 +1,10 @@
 /* TEAM & AUTHOR */
 Name: Emilio Fonseca
-Role: Full-Stack Developer, AI Engineer & Creative Technologist
+Role: AI Engineer (AI agents, LLMs & applied machine learning), Full-Stack Developer & Creative Technologist
+Current Employer: MN Home Center (Tamaulipas, Mexico)
+CV (PDF): https://emiliougarte65.github.io/portafolio-web/cv/Emilio-Fonseca-CV-AI-Engineer-EN.pdf
 Email: emilio656565@outlook.com
-WhatsApp / Phone: +52 833 681 7886
+WhatsApp / Phone: +52 833 127 3591
 Portfolio: https://emiliougarte65.github.io/portafolio-web/
 Interactive CV (ES): https://emiliougarte65.github.io/portafolio-web/cv/
 Interactive CV (EN): https://emiliougarte65.github.io/portafolio-web/cv/en/

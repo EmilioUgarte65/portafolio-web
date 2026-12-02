@@ -343,7 +343,7 @@ def build_page(lang="es"):
           "url": "https://emiliougarte65.github.io/portafolio-web/",
           "image": "https://emiliougarte65.github.io/portafolio-web/og-cover.png",
           "email": "mailto:emilio656565@outlook.com",
-          "telephone": "+528336817886",
+          "telephone": "+528331273591",
           "sameAs": [
             "https://github.com/EmilioUgarte65",
             "https://www.linkedin.com/in/emilio-fonseca65"
@@ -440,7 +440,7 @@ def build_page(lang="es"):
         "name": "Emilio Fonseca · Ingeniería de Software & IA",
         "url": "https://emiliougarte65.github.io/portafolio-web/",
         "image": "https://emiliougarte65.github.io/portafolio-web/og-cover.png",
-        "telephone": "+528336817886",
+        "telephone": "+528331273591",
         "email": "emilio656565@outlook.com",
         "priceRange": "$$",
         "founder": {{
@@ -506,7 +506,7 @@ def build_page(lang="es"):
             "name": "{'¿Cómo contactar o contratar a Emilio Fonseca?' if is_es else 'How can someone contact or hire Emilio Fonseca?'}",
             "acceptedAnswer": {{
               "@type": "Answer",
-              "text": "{'Puedes contactarlo directamente por WhatsApp al +52 833 681 7886, por correo electrónico en emilio656565@outlook.com, o explorar su currículum interactivo y 18 demostraciones en vivo en https://emiliougarte65.github.io/portafolio-web/.' if is_es else 'You can contact him directly on WhatsApp at +52 833 681 7886, by email at emilio656565@outlook.com, or explore his interactive resume and 18 live demos at https://emiliougarte65.github.io/portafolio-web/.'}"
+              "text": "{'Puedes contactarlo directamente por WhatsApp al +52 833 127 3591, por correo electrónico en emilio656565@outlook.com, o explorar su currículum interactivo y 18 demostraciones en vivo en https://emiliougarte65.github.io/portafolio-web/.' if is_es else 'You can contact him directly on WhatsApp at +52 833 127 3591, by email at emilio656565@outlook.com, or explore his interactive resume and 18 live demos at https://emiliougarte65.github.io/portafolio-web/.'}"
             }}
           }}
         ]
@@ -1571,7 +1571,7 @@ def build_page(lang="es"):
         </details>
         <details class="faq-item">
           <summary>{'¿Cómo contactar o contratar a Emilio Fonseca?' if is_es else 'How can someone contact or hire Emilio Fonseca?'}</summary>
-          <p>{'Puedes contactarlo directamente por WhatsApp al +52 833 681 7886, por correo electrónico en emilio656565@outlook.com, o explorar su currículum interactivo y 18 demostraciones en vivo en este catálogo.' if is_es else 'You can contact him directly on WhatsApp at +52 833 681 7886, by email at emilio656565@outlook.com, or explore his interactive resume and 18 live demos right here in this portfolio.'}</p>
+          <p>{'Puedes contactarlo directamente por WhatsApp al +52 833 127 3591, por correo electrónico en emilio656565@outlook.com, o explorar su currículum interactivo y 18 demostraciones en vivo en este catálogo.' if is_es else 'You can contact him directly on WhatsApp at +52 833 127 3591, by email at emilio656565@outlook.com, or explore his interactive resume and 18 live demos right here in this portfolio.'}</p>
         </details>
       </div>
     </div>
@@ -1584,7 +1584,7 @@ def build_page(lang="es"):
         <h2>{i18n['contact_title']}</h2>
         <p>{i18n['contact_lead']}</p>
         <div class="contact-links-grid">
-          <a class="btn btn-primary" href="https://wa.me/528336817886?text=Hola%20Emilio%2C%20vi%20tu%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener">{i18n['contact_wa']}</a>
+          <a class="btn btn-primary" href="https://wa.me/528331273591?text=Hola%20Emilio%2C%20vi%20tu%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener">{i18n['contact_wa']}</a>
           <a class="btn btn-ghost" href="{root_prefix}cv/">{i18n['contact_cv_interactive']}</a>
           <a class="btn btn-ghost" href="{root_prefix}cv/Emilio-Fonseca-CV-ES.pdf" download>{i18n['contact_cv_pdf']}</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/emilio-fonseca65" target="_blank" rel="noopener">LinkedIn</a>

@@ -16,7 +16,7 @@ Ruta Clara ejecuta en un Web Worker el motor original de rutas, sobre una red vi
 
 Web Studio permite explorar su editor con medios sintéticos; las funciones que requieren motores de render o servicios de IA no se conectan a servicios reales.
 
-`tools/build_showcase_additions.py` actualiza las primeras cuatro presentaciones nuevas y sus tarjetas. `tools/complete_original_showcases.py` integra las diez presentaciones restantes y sus accesos. Ninguno genera sustitutos de las aplicaciones. `tools/build_public_cv.py` genera los CV públicos.
+`tools/build_showcase_additions.py` actualiza las primeras cuatro presentaciones nuevas y sus tarjetas. `tools/complete_original_showcases.py` integra las diez presentaciones restantes y sus accesos. Ninguno genera sustitutos de las aplicaciones. `tools/build_public_cv.py` publica en `cv/` el CV de AI Engineer (PDF en rutas nuevas y viejas, JSON Resume y Markdown) copiándolo de la carpeta hermana `CV-AI-Engineer-2026-12-02`; ya no genera el CV anónimo. Las páginas `cv/index.html` y `cv/en/index.html` se editan a mano. El archivo `.nojekyll` hace que GitHub Pages sirva tal cual los `.md` y `cv/_new.pdf`.
 
 Festo presenta el flujo de automatización y render dinámico de felicitaciones. Totem administra textos y contenidos en memoria, sin controlar pantallas. Ourway conserva la escena orbital original; las conexiones a álbumes privados están deshabilitadas. Radar usa clientes, cotizaciones y series ficticias; los módulos sin muestra permanecen vacíos. Mundial conserva el conjunto público del proyecto y su fecha de corte. Marquesina utiliza un perfil ficticio y videos propios, sin atribuir a Emilio la carrera o producción audiovisual de otra persona.
 
