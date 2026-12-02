@@ -1,30 +1,24 @@
 # Portafolio de Emilio Fonseca
 
-Portafolio bilingüe con showcases y demos de los frontends originales.
+Portafolio bilingüe (ES/EN) de Emilio Fonseca, **AI Engineer** en MN Home Center, donde diseñó y construyó **Chek**, la plataforma de ventas gamificada con IA. Se publica con GitHub Pages en https://emiliougarte65.github.io/portafolio-web/.
 
-Las interfaces mantienen su distribución, tipografías, espaciado, paneles y controles. Las adaptaciones se limitan a identidad visual, paletas, datos ficticios y proveedores locales de datos necesarios para la demostración.
+## Qué hay
 
-El catálogo incluye 21 proyectos y 15 demos de sus frontends originales: Web Studio, Nexo, Lumen, Núcleo, Pulso, Vértice, Vitrina, Ruta Clara, MyAccountant, Ourway, Mundial, Radar, Marquesina y Totem.
+- **Portada** (`index.html`, `en/index.html`) con el catálogo de 22 proyectos.
+- **Fichas de proyecto** en `proyectos/<slug>/` y `en/projects/<slug>/`. Cada ficha explica el proyecto; no son apps en vivo. La ficha de Chek vive en `proyectos/distrito/` y `en/projects/distrito/` (se conservó esa dirección para no romper enlaces).
+- **CV** en `cv/`: páginas `cv/index.html` y `cv/en/index.html` (se editan a mano), PDF de una página en ES y EN, Markdown con el perfil completo y JSON Resume.
+- **Para buscadores e IA**: `llms.txt`, `llms-full.txt`, `humans.txt`, `sitemap.xml` y `robots.txt`.
 
-Festo, Brújula, Dexter y Dino AI conservan sus showcases como proyectos y automatizaciones de backend sin frontend inventado. Inferencia eficiente presenta mediciones verificadas de su línea base. Juego de construcción tiene showcase, pero su demo jugable requiere una compilación sin identidad empresarial.
+## Cómo verlo en local
 
-Para abrir la versión local: `python -m http.server 4173`. Abre `http://localhost:4173/`.
+`python -m http.server 4173` en esta carpeta y abrir `http://localhost:4173/`.
 
-Los frontends viven en `demos/`. Sus estilos son los originales; no comparten una hoja que sustituya el diseño de las aplicaciones. Los adaptadores usan datos ficticios y no conectan cuentas ni servicios empresariales.
+## Cómo se actualiza el CV
 
-Ruta Clara ejecuta en un Web Worker el motor original de rutas, sobre una red vial pública de OpenStreetMap. Los mapas base requieren conexión; el cálculo de recorridos utiliza el grafo incluido. Los pedidos, unidades y ubicaciones de entrega son inventados. La demostración del plan conserva una asignación de ejemplo y no sustituye la optimización completa del servidor.
+El CV de AI Engineer se genera fuera del repo, en la carpeta hermana `CV-AI-Engineer-2026-12-02` (`generar_cv.py`). Después, `python tools/build_public_cv.py` lo copia a `cv/`: PDFs en las rutas nuevas (`Emilio-Fonseca-CV-AI-Engineer-ES.pdf` / `-EN.pdf`) y en las viejas (`Emilio-Fonseca-CV-ES.pdf`, `-EN.pdf`, `-ES-modern.pdf`, `-EN-modern.pdf`), `resume.json` / `resume.es.json` y `cv-ai-engineer-es.md` / `-en.md`. El archivo `.nojekyll` hace que GitHub Pages sirva los `.md` tal cual.
 
-Web Studio permite explorar su editor con medios sintéticos; las funciones que requieren motores de render o servicios de IA no se conectan a servicios reales.
+Reglas del contenido del CV: de Chek y de MN Home Center no se publican cifras; solo «una suma considerable en ventas», una vez por pieza. El PDF de una página va sin cifras. Los datos de los proyectos propios (Inferencia, Predictor Mundial, Dexter) son los mismos que dicen sus fichas.
 
-`tools/build_showcase_additions.py` actualiza las primeras cuatro presentaciones nuevas y sus tarjetas. `tools/complete_original_showcases.py` integra las diez presentaciones restantes y sus accesos. Ninguno genera sustitutos de las aplicaciones. `tools/build_public_cv.py` publica en `cv/` el CV de AI Engineer (PDF en rutas nuevas y viejas, JSON Resume y Markdown) copiándolo de la carpeta hermana `CV-AI-Engineer-2026-12-02`; ya no genera el CV anónimo. Las páginas `cv/index.html` y `cv/en/index.html` se editan a mano. El archivo `.nojekyll` hace que GitHub Pages sirva tal cual los `.md` y `cv/_new.pdf`.
+## Otras herramientas
 
-Festo presenta el flujo de automatización y render dinámico de felicitaciones. Totem administra textos y contenidos en memoria, sin controlar pantallas. Ourway conserva la escena orbital original; las conexiones a álbumes privados están deshabilitadas. Radar usa clientes, cotizaciones y series ficticias; los módulos sin muestra permanecen vacíos. Mundial conserva el conjunto público del proyecto y su fecha de corte. Marquesina utiliza un perfil ficticio y videos propios, sin atribuir a Emilio la carrera o producción audiovisual de otra persona.
-
-La revisión local está documentada en `docs/REVISION-FRONTENDS.md`. La actualización completa del portafolio permanece local.
-
-Ourway y MyAccountant están publicados por separado, con datos de ejemplo y sus diseños originales:
-
-- [Ourway](https://emiliougarte65.github.io/web-dev-eyes-personal-demos/ourway/)
-- [MyAccountant](https://emiliougarte65.github.io/web-dev-eyes-personal-demos/myaccountant/)
-
-El [repositorio de publicación](https://github.com/EmilioUgarte65/web-dev-eyes-personal-demos) contiene únicamente las demos compiladas. Los repositorios fuente siguen privados. La comprobación del sitio público está en `docs/VERIFICACION-PUBLICACION-PERSONALES.json`.
+`tools/` tiene los scripts que arman las fichas y el catálogo (`build_showcase_additions.py`, `complete_original_showcases.py`, `inject_subpages_seo.py`, `check_site.py` y otros). La revisión local está documentada en `docs/`.

@@ -1,0 +1,817 @@
+{
+ "_comment": "Fuente de la portada (index.html y en/index.html): catálogo, previews, FAQ y JSON-LD. Aplicar con: python tools/build_portada.py. Sin enlaces a pruebas en vivo; sin cifras de MN Home Center / Chek.",
+ "order": [
+  "distrito",
+  "cora",
+  "inferencia",
+  "dexter",
+  "lumen",
+  "mundial",
+  "dino-ai",
+  "web-studio",
+  "radar",
+  "nexo",
+  "brujula",
+  "ruta-clara",
+  "nucleo",
+  "vertice",
+  "vitrina",
+  "pulso",
+  "festo",
+  "myaccountant",
+  "juego-construccion",
+  "ourway",
+  "totem",
+  "marquesina"
+ ],
+ "categories": {
+  "ia": {
+   "es": "IA & Machine Learning",
+   "en": "AI & Machine Learning"
+  },
+  "auto": {
+   "es": "Automatización & BI",
+   "en": "Automation & BI"
+  },
+  "web": {
+   "es": "Web Apps & ERP",
+   "en": "Web Apps & ERP"
+  },
+  "hardware": {
+   "es": "3D, Videojuegos & Hardware",
+   "en": "3D, Games & Hardware"
+  }
+ },
+ "svgs": {
+  "inferencia": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"320\" height=\"168\" fill=\"#0d1320\"/><rect x=\"20\" y=\"18\" width=\"280\" height=\"132\" rx=\"10\" fill=\"#151d2f\"/><text x=\"34\" y=\"44\" font-size=\"11\" fill=\"#38bdf8\" font-family=\"system-ui, sans-serif\" font-weight=\"700\" letter-spacing=\"1\">GPTQ · CUANTIZACIÓN · PPL</text><text x=\"34\" y=\"76\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT4</text><rect x=\"74\" y=\"66\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"66\" width=\"166\" height=\"12\" rx=\"6\" fill=\"#34d399\"/><text x=\"290\" y=\"76\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">1.01×</text><text x=\"34\" y=\"104\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT3</text><rect x=\"74\" y=\"94\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"94\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#38bdf8\"/><text x=\"290\" y=\"104\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">1.15×</text><text x=\"34\" y=\"132\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT2</text><rect x=\"74\" y=\"122\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"122\" width=\"60\" height=\"12\" rx=\"6\" fill=\"#818cf8\"/><text x=\"290\" y=\"132\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">12.45×</text></svg>",
+  "inferencia_en": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"320\" height=\"168\" fill=\"#0d1320\"/><rect x=\"20\" y=\"18\" width=\"280\" height=\"132\" rx=\"10\" fill=\"#151d2f\"/><text x=\"34\" y=\"44\" font-size=\"11\" fill=\"#38bdf8\" font-family=\"system-ui, sans-serif\" font-weight=\"700\" letter-spacing=\"1\">GPTQ · QUANTIZATION · PPL</text><text x=\"34\" y=\"76\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT4</text><rect x=\"74\" y=\"66\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"66\" width=\"166\" height=\"12\" rx=\"6\" fill=\"#34d399\"/><text x=\"290\" y=\"76\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">1.01×</text><text x=\"34\" y=\"104\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT3</text><rect x=\"74\" y=\"94\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"94\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#38bdf8\"/><text x=\"290\" y=\"104\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">1.15×</text><text x=\"34\" y=\"132\" font-size=\"12\" fill=\"#cbd5e1\" font-family=\"system-ui, sans-serif\" font-weight=\"700\">INT2</text><rect x=\"74\" y=\"122\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#1b2540\"/><rect x=\"74\" y=\"122\" width=\"60\" height=\"12\" rx=\"6\" fill=\"#818cf8\"/><text x=\"290\" y=\"132\" font-size=\"11\" fill=\"#94a3b8\" font-family=\"system-ui, sans-serif\" text-anchor=\"end\">12.45×</text></svg>",
+  "dino-ai": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n              <rect width=\"320\" height=\"168\" fill=\"#0d1320\"/>\n              <text x=\"20\" y=\"30\" font-size=\"11\" fill=\"#a78bfa\" font-family=\"monospace\">DQN · reward ↑</text>\n              <polyline points=\"20,72 50,70 80,62 110,58 140,46 170,44 200,34 230,30 260,22 290,20\" fill=\"none\" stroke=\"#59e6c3\" stroke-width=\"2\"/>\n              <line x1=\"20\" y1=\"124\" x2=\"300\" y2=\"124\" stroke=\"#3a4663\" stroke-width=\"2\"/>\n              <!-- dino -->\n              <g fill=\"#6ea8fe\">\n                <rect x=\"46\" y=\"96\" width=\"20\" height=\"22\" rx=\"2\"/><rect x=\"60\" y=\"90\" width=\"14\" height=\"14\" rx=\"2\"/><rect x=\"72\" y=\"94\" width=\"5\" height=\"4\"/>\n                <rect x=\"48\" y=\"118\" width=\"5\" height=\"8\"/><rect x=\"58\" y=\"118\" width=\"5\" height=\"8\"/>\n              </g>\n              <!-- detection box -->\n              <rect class=\"anim-pulse\" x=\"216\" y=\"92\" width=\"34\" height=\"34\" rx=\"2\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n              <!-- cactus -->\n              <g class=\"anim-move\" fill=\"#59e6c3\"><rect x=\"226\" y=\"96\" width=\"8\" height=\"28\" rx=\"2\"/><rect x=\"220\" y=\"104\" width=\"6\" height=\"10\" rx=\"2\"/><rect x=\"234\" y=\"100\" width=\"6\" height=\"12\" rx=\"2\"/></g>\n            </svg>",
+  "dino-ai_en": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n              <rect width=\"320\" height=\"168\" fill=\"#0d1320\"/>\n              <text x=\"20\" y=\"30\" font-size=\"11\" fill=\"#a78bfa\" font-family=\"monospace\">DQN · reward ↑</text>\n              <polyline points=\"20,72 50,70 80,62 110,58 140,46 170,44 200,34 230,30 260,22 290,20\" fill=\"none\" stroke=\"#59e6c3\" stroke-width=\"2\"/>\n              <line x1=\"20\" y1=\"124\" x2=\"300\" y2=\"124\" stroke=\"#3a4663\" stroke-width=\"2\"/>\n              <!-- dino -->\n              <g fill=\"#6ea8fe\">\n                <rect x=\"46\" y=\"96\" width=\"20\" height=\"22\" rx=\"2\"/><rect x=\"60\" y=\"90\" width=\"14\" height=\"14\" rx=\"2\"/><rect x=\"72\" y=\"94\" width=\"5\" height=\"4\"/>\n                <rect x=\"48\" y=\"118\" width=\"5\" height=\"8\"/><rect x=\"58\" y=\"118\" width=\"5\" height=\"8\"/>\n              </g>\n              <!-- detection box -->\n              <rect class=\"anim-pulse\" x=\"216\" y=\"92\" width=\"34\" height=\"34\" rx=\"2\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n              <!-- cactus -->\n              <g class=\"anim-move\" fill=\"#59e6c3\"><rect x=\"226\" y=\"96\" width=\"8\" height=\"28\" rx=\"2\"/><rect x=\"220\" y=\"104\" width=\"6\" height=\"10\" rx=\"2\"/><rect x=\"234\" y=\"100\" width=\"6\" height=\"12\" rx=\"2\"/></g>\n            </svg>",
+  "marquesina": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"320\" height=\"168\" fill=\"#0b0f19\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"92\" fill=\"#1a1030\"/><text x=\"22\" y=\"50\" font-size=\"24\" fill=\"#f8fafc\" font-family=\"system-ui, sans-serif\" font-weight=\"800\" letter-spacing=\"1\">PORTAFOLIO</text><rect x=\"22\" y=\"62\" width=\"120\" height=\"6\" rx=\"3\" fill=\"#e11d48\"/><g><rect x=\"16\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#1f2937\"/><rect x=\"90\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#273449\"/><rect x=\"164\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#1f2937\"/><rect x=\"238\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#273449\"/><path d=\"M44 121 l14 7 -14 7z\" fill=\"#f8fafc\" opacity=\".85\"/></g></svg>",
+  "marquesina_en": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><rect width=\"320\" height=\"168\" fill=\"#0b0f19\"/><rect x=\"0\" y=\"0\" width=\"320\" height=\"92\" fill=\"#1a1030\"/><text x=\"22\" y=\"50\" font-size=\"24\" fill=\"#f8fafc\" font-family=\"system-ui, sans-serif\" font-weight=\"800\" letter-spacing=\"1\">PORTFOLIO</text><rect x=\"22\" y=\"62\" width=\"120\" height=\"6\" rx=\"3\" fill=\"#e11d48\"/><g><rect x=\"16\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#1f2937\"/><rect x=\"90\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#273449\"/><rect x=\"164\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#1f2937\"/><rect x=\"238\" y=\"106\" width=\"66\" height=\"44\" rx=\"6\" fill=\"#273449\"/><path d=\"M44 121 l14 7 -14 7z\" fill=\"#f8fafc\" opacity=\".85\"/></g></svg>",
+  "brujula": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n              <rect width=\"320\" height=\"168\" fill=\"#0d1320\"/>\n              <rect x=\"0\" y=\"0\" width=\"320\" height=\"22\" fill=\"#0b2e27\"/>\n              <circle cx=\"14\" cy=\"11\" r=\"6\" fill=\"#25d366\"/><text x=\"14\" y=\"14.5\" font-size=\"7\" fill=\"#063a25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\">B</text>\n              <text x=\"28\" y=\"14.5\" font-size=\"8\" fill=\"#9fc7bd\" font-family=\"sans-serif\" font-weight=\"700\">Brújula · Reporte diario</text>\n              <rect x=\"14\" y=\"34\" width=\"172\" height=\"66\" rx=\"10\" fill=\"#152e27\"/>\n              <text x=\"26\" y=\"50\" font-size=\"8\" fill=\"#bfe3da\" font-family=\"sans-serif\" font-weight=\"700\">Tus ventas de hoy</text>\n              <rect x=\"26\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"26\" y=\"72\" width=\"13\" height=\"16\" rx=\"2\" fill=\"#25d366\"/>\n              <rect x=\"44\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"44\" y=\"66\" width=\"13\" height=\"22\" rx=\"2\" fill=\"#25d366\"/>\n              <rect x=\"62\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"62\" y=\"61\" width=\"13\" height=\"27\" rx=\"2\" fill=\"#59e6c3\"/>\n              <text x=\"90\" y=\"68\" font-size=\"7\" fill=\"#8aa39b\" font-family=\"sans-serif\">Meta</text>\n              <text x=\"90\" y=\"83\" font-size=\"14\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\">en meta</text>\n              <rect class=\"anim-pulse\" x=\"142\" y=\"78\" width=\"36\" height=\"14\" rx=\"7\" fill=\"#25d366\"/><text x=\"160\" y=\"88\" font-size=\"6.5\" fill=\"#063a25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\">a diario</text>\n              <rect x=\"198\" y=\"34\" width=\"108\" height=\"120\" rx=\"10\" fill=\"#11212e\" stroke=\"#1f3340\"/>\n              <text x=\"210\" y=\"50\" font-size=\"7.5\" fill=\"#a5b4fc\" font-family=\"sans-serif\" font-weight=\"700\">Reporte admin</text>\n              <text x=\"210\" y=\"62\" font-size=\"6.5\" fill=\"#6b7a90\" font-family=\"sans-serif\">Cierre del día</text>\n              <rect x=\"210\" y=\"70\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"73\" width=\"40\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"78.5\" font-size=\"6.5\" fill=\"#59e6c3\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">al día</text>\n              <rect x=\"210\" y=\"85\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"88\" width=\"54\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"93.5\" font-size=\"6.5\" fill=\"#6ea8fe\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">equipo</text>\n              <rect x=\"210\" y=\"100\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"103\" width=\"32\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"108.5\" font-size=\"6.5\" fill=\"#fbbf77\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">hoy</text>\n              <polyline points=\"210,142 228,136 246,138 264,128 282,121 298,115\" fill=\"none\" stroke=\"#59e6c3\" stroke-width=\"2\"/>\n              <circle class=\"anim-pulse\" cx=\"298\" cy=\"115\" r=\"2.6\" fill=\"#59e6c3\"/>\n            </svg>",
+  "brujula_en": "<svg viewBox=\"0 0 320 168\" preserveAspectRatio=\"xMidYMid slice\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n              <rect width=\"320\" height=\"168\" fill=\"#0d1320\"/>\n              <rect x=\"0\" y=\"0\" width=\"320\" height=\"22\" fill=\"#0b2e27\"/>\n              <circle cx=\"14\" cy=\"11\" r=\"6\" fill=\"#25d366\"/><text x=\"14\" y=\"14.5\" font-size=\"7\" fill=\"#063a25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\">B</text>\n              <text x=\"28\" y=\"14.5\" font-size=\"8\" fill=\"#9fc7bd\" font-family=\"sans-serif\" font-weight=\"700\">Brújula · Daily report</text>\n              <rect x=\"14\" y=\"34\" width=\"172\" height=\"66\" rx=\"10\" fill=\"#152e27\"/>\n              <text x=\"26\" y=\"50\" font-size=\"8\" fill=\"#bfe3da\" font-family=\"sans-serif\" font-weight=\"700\">Today's sales</text>\n              <rect x=\"26\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"26\" y=\"72\" width=\"13\" height=\"16\" rx=\"2\" fill=\"#25d366\"/>\n              <rect x=\"44\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"44\" y=\"66\" width=\"13\" height=\"22\" rx=\"2\" fill=\"#25d366\"/>\n              <rect x=\"62\" y=\"58\" width=\"13\" height=\"30\" rx=\"2\" fill=\"#1f4a3e\"/><rect x=\"62\" y=\"61\" width=\"13\" height=\"27\" rx=\"2\" fill=\"#59e6c3\"/>\n              <text x=\"90\" y=\"68\" font-size=\"7\" fill=\"#8aa39b\" font-family=\"sans-serif\">Goal</text>\n              <text x=\"90\" y=\"83\" font-size=\"14\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\">on goal</text>\n              <rect class=\"anim-pulse\" x=\"142\" y=\"78\" width=\"36\" height=\"14\" rx=\"7\" fill=\"#25d366\"/><text x=\"160\" y=\"88\" font-size=\"6.5\" fill=\"#063a25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\">daily</text>\n              <rect x=\"198\" y=\"34\" width=\"108\" height=\"120\" rx=\"10\" fill=\"#11212e\" stroke=\"#1f3340\"/>\n              <text x=\"210\" y=\"50\" font-size=\"7.5\" fill=\"#a5b4fc\" font-family=\"sans-serif\" font-weight=\"700\">Manager report</text>\n              <text x=\"210\" y=\"62\" font-size=\"6.5\" fill=\"#6b7a90\" font-family=\"sans-serif\">Daily close</text>\n              <rect x=\"210\" y=\"70\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"73\" width=\"40\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"78.5\" font-size=\"6.5\" fill=\"#59e6c3\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">on track</text>\n              <rect x=\"210\" y=\"85\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"88\" width=\"54\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"93.5\" font-size=\"6.5\" fill=\"#6ea8fe\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">team</text>\n              <rect x=\"210\" y=\"100\" width=\"84\" height=\"11\" rx=\"3\" fill=\"#172433\"/><rect x=\"214\" y=\"103\" width=\"32\" height=\"5\" rx=\"2.5\" fill=\"#3a4663\"/><text x=\"290\" y=\"108.5\" font-size=\"6.5\" fill=\"#fbbf77\" text-anchor=\"end\" font-family=\"sans-serif\" font-weight=\"700\">today</text>\n              <polyline points=\"210,142 228,136 246,138 264,128 282,121 298,115\" fill=\"none\" stroke=\"#59e6c3\" stroke-width=\"2\"/>\n              <circle class=\"anim-pulse\" cx=\"298\" cy=\"115\" r=\"2.6\" fill=\"#59e6c3\"/>\n            </svg>"
+ },
+ "projects": {
+  "distrito": {
+   "cat": "ia",
+   "image": "chek.jpg",
+   "svg": null,
+   "search_extra": "chek check distrito mn home center gamificación gamification ventas sales asesores reps erp modelos predictivos predictive recomendación recommendation",
+   "es": {
+    "title": "Chek · Plataforma de ventas con IA",
+    "tag": "MN Home Center · IA aplicada a ventas",
+    "desc": "Plataforma gamificada de ventas con IA que diseñé y construí en MN Home Center: convierte los datos del ERP en misiones diarias para los asesores, con modelos predictivos y un sistema de recomendación.",
+    "stack": [
+     "Python",
+     "Machine Learning",
+     "Sistemas de recomendación",
+     "PWA",
+     "SQL Server",
+     "Three.js",
+     "Docker",
+     "Playwright"
+    ]
+   },
+   "en": {
+    "title": "Chek · AI sales platform",
+    "tag": "MN Home Center · AI for sales",
+    "desc": "Gamified AI sales platform I designed and built at MN Home Center: it turns ERP data into daily missions for sales reps, with predictive models and a recommendation system.",
+    "stack": [
+     "Python",
+     "Machine Learning",
+     "Recommender systems",
+     "PWA",
+     "SQL Server",
+     "Three.js",
+     "Docker",
+     "Playwright"
+    ]
+   }
+  },
+  "cora": {
+   "cat": "ia",
+   "image": "cora-chat.jpg",
+   "svg": null,
+   "search_extra": "agente agent whatsapp llm rag erp",
+   "es": {
+    "title": "CORA · Asistente de IA conversacional",
+    "tag": "IA Conversacional · RAG",
+    "desc": "Asistente de IA por WhatsApp: entiende texto, voz e imágenes, da el precio real del ERP, cotiza en PDF y escala a una persona cuando hace falta.",
+    "stack": [
+     "Node.js",
+     "LLMs (OpenAI / Claude)",
+     "RAG",
+     "SQL Server",
+     "WhatsApp API"
+    ]
+   },
+   "en": {
+    "title": "CORA · Conversational AI Assistant",
+    "tag": "Conversational AI · RAG",
+    "desc": "AI assistant on WhatsApp: understands text, voice and images, quotes real ERP prices as a PDF and hands off to a person when needed.",
+    "stack": [
+     "Node.js",
+     "LLMs (OpenAI / Claude)",
+     "RAG",
+     "SQL Server",
+     "WhatsApp API"
+    ]
+   }
+  },
+  "inferencia": {
+   "cat": "ia",
+   "image": null,
+   "svg": "inferencia",
+   "search_extra": "inferencia inference cuantización quantization llm gpu",
+   "es": {
+    "title": "Inferencia eficiente",
+    "tag": "Investigación en IA",
+    "desc": "Laboratorio de cuantización de LLMs para GPUs de 4 GB: GPTQ deja INT4 e INT3 casi sin pérdida y rompe el muro de INT2 (de 2,588× a 12.45×).",
+    "stack": [
+     "Python",
+     "PyTorch",
+     "CUDA",
+     "GPTQ",
+     "Ollama"
+    ]
+   },
+   "en": {
+    "title": "Inferencia eficiente",
+    "tag": "AI research",
+    "desc": "An LLM quantization lab for 4 GB GPUs: GPTQ makes INT4 and INT3 near-lossless and breaks the INT2 wall (from 2,588× down to 12.45×).",
+    "stack": [
+     "Python",
+     "PyTorch",
+     "CUDA",
+     "GPTQ",
+     "Ollama"
+    ]
+   }
+  },
+  "dexter": {
+   "cat": "ia",
+   "image": "../dexter-banner.jpg",
+   "svg": null,
+   "search_extra": "agentes agents mcp memoria memory claude code",
+   "es": {
+    "title": "Dexter · Asistentes de IA a tu medida",
+    "tag": "Inteligencia artificial",
+    "desc": "Configurador de ecosistema para agentes de IA: memoria persistente, 46+ skills bajo demanda y servidores MCP en Claude Code, Cursor, Codex y más.",
+    "stack": [
+     "Python",
+     "MCP",
+     "SQLite",
+     "Node.js",
+     "Go"
+    ]
+   },
+   "en": {
+    "title": "Dexter · Custom AI assistants",
+    "tag": "Artificial intelligence",
+    "desc": "Ecosystem configurator for AI agents: persistent memory, 46+ on-demand skills and MCP servers for Claude Code, Cursor, Codex and more.",
+    "stack": [
+     "Python",
+     "MCP",
+     "SQLite",
+     "Node.js",
+     "Go"
+    ]
+   }
+  },
+  "lumen": {
+   "cat": "ia",
+   "image": "lumen.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Lumen · Pregúntale a tus números",
+    "tag": "Reportes inteligentes",
+    "desc": "BI conversacional: preguntas por voz o texto que un LLM convierte en SQL de solo lectura, ejecuta y narra, con tableros y exportación a Excel.",
+    "stack": [
+     "Node.js",
+     "Express",
+     "NL-to-SQL",
+     "SQL Server",
+     "Chart.js"
+    ]
+   },
+   "en": {
+    "title": "Lumen · Ask your numbers",
+    "tag": "Smart reporting",
+    "desc": "Conversational BI: voice or text questions that an LLM turns into read-only SQL, runs and narrates, with dashboards and Excel export.",
+    "stack": [
+     "Node.js",
+     "Express",
+     "NL-to-SQL",
+     "SQL Server",
+     "Chart.js"
+    ]
+   }
+  },
+  "mundial": {
+   "cat": "ia",
+   "image": "mundial.jpg",
+   "svg": null,
+   "search_extra": "fútbol football soccer",
+   "es": {
+    "title": "Mundial 2026 · Predicción con IA",
+    "tag": "Machine Learning · Simulación",
+    "desc": "Predicción del Mundial 2026 con Elo, Dixon-Coles y XGBoost sobre 49k+ partidos históricos, y 10,000 simulaciones Monte Carlo del torneo.",
+    "stack": [
+     "Python",
+     "XGBoost",
+     "Elo",
+     "Monte Carlo",
+     "scikit-learn"
+    ]
+   },
+   "en": {
+    "title": "World Cup 2026 · AI prediction",
+    "tag": "Machine Learning · Simulation",
+    "desc": "2026 World Cup prediction with Elo, Dixon-Coles and XGBoost over 49k+ historical matches, plus 10,000 Monte Carlo tournament simulations.",
+    "stack": [
+     "Python",
+     "XGBoost",
+     "Elo",
+     "Monte Carlo",
+     "scikit-learn"
+    ]
+   }
+  },
+  "dino-ai": {
+   "cat": "ia",
+   "image": null,
+   "svg": "dino-ai",
+   "search_extra": "reinforcement refuerzo visión vision",
+   "es": {
+    "title": "Dino AI · Una IA que aprende sola",
+    "tag": "Inteligencia artificial",
+    "desc": "Una IA que aprende sola a jugar al dinosaurio de Chrome: ve la pantalla con OpenCV y decide cuándo saltar con aprendizaje por refuerzo (DQN).",
+    "stack": [
+     "Python",
+     "DQN",
+     "Stable-Baselines3",
+     "Gymnasium",
+     "OpenCV"
+    ]
+   },
+   "en": {
+    "title": "Dino AI · An AI that learns on its own",
+    "tag": "Artificial intelligence",
+    "desc": "An AI that teaches itself Chrome's dinosaur game: it reads the screen with OpenCV and learns when to jump through reinforcement learning (DQN).",
+    "stack": [
+     "Python",
+     "DQN",
+     "Stable-Baselines3",
+     "Gymnasium",
+     "OpenCV"
+    ]
+   }
+  },
+  "web-studio": {
+   "cat": "ia",
+   "image": "web-studio.jpg",
+   "svg": null,
+   "search_extra": "dev-eyes studio video",
+   "es": {
+    "title": "Web Studio",
+    "tag": "IA & Video Editor",
+    "desc": "Editor de video local con IA: le cuentas la idea y arma una línea de tiempo multipista editable; exporta a MP4, Premiere o DaVinci.",
+    "stack": [
+     "Python",
+     "FastAPI",
+     "FFmpeg",
+     "Claude · Codex",
+     "JavaScript"
+    ]
+   },
+   "en": {
+    "title": "Web Studio",
+    "tag": "AI & Video Editor",
+    "desc": "Local AI video editor: describe the idea and it builds an editable multitrack timeline; exports to MP4, Premiere or DaVinci.",
+    "stack": [
+     "Python",
+     "FastAPI",
+     "FFmpeg",
+     "Claude · Codex",
+     "JavaScript"
+    ]
+   }
+  },
+  "radar": {
+   "cat": "auto",
+   "image": "radar.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Radar",
+    "tag": "Analítica comercial",
+    "desc": "Analítica comercial: lee el ERP en una pasada, prioriza clientes y cotizaciones con una fórmula visible y busca en milisegundos.",
+    "stack": [
+     "Python",
+     "SQLite FTS5",
+     "SQL Server",
+     "JavaScript"
+    ]
+   },
+   "en": {
+    "title": "Radar",
+    "tag": "Commercial analytics",
+    "desc": "Commercial analytics: reads the ERP in one pass, ranks customers and quotes with a visible formula and searches in milliseconds.",
+    "stack": [
+     "Python",
+     "SQLite FTS5",
+     "SQL Server",
+     "JavaScript"
+    ]
+   }
+  },
+  "nexo": {
+   "cat": "auto",
+   "image": "nexo.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Nexo · Tu asistente por WhatsApp",
+    "tag": "Atención al cliente",
+    "desc": "CRM de WhatsApp para todo el equipo: bandeja compartida, IA activable por chat, agentes y flujos sin programar, y conexión al ERP.",
+    "stack": [
+     "Node.js",
+     "React",
+     "Socket.IO",
+     "SQL Server",
+     "WhatsApp Cloud API"
+    ]
+   },
+   "en": {
+    "title": "Nexo · Your WhatsApp assistant",
+    "tag": "Customer support",
+    "desc": "Team WhatsApp CRM: shared inbox, AI you switch on per chat, no-code agents and flows, and a live ERP connection.",
+    "stack": [
+     "Node.js",
+     "React",
+     "Socket.IO",
+     "SQL Server",
+     "WhatsApp Cloud API"
+    ]
+   }
+  },
+  "brujula": {
+   "cat": "auto",
+   "image": null,
+   "svg": "brujula",
+   "search_extra": "",
+   "es": {
+    "title": "Brújula · Tus números por WhatsApp",
+    "tag": "BI por WhatsApp",
+    "desc": "BI por WhatsApp: cada vendedor recibe sus ventas, meta y cotizaciones dos veces al día, y el administrador el cierre del equipo.",
+    "stack": [
+     "Python",
+     "pandas",
+     "SQL Server",
+     "WhatsApp Cloud API"
+    ]
+   },
+   "en": {
+    "title": "Brújula · Your numbers on WhatsApp",
+    "tag": "BI over WhatsApp",
+    "desc": "BI over WhatsApp: each rep gets their sales, goal and quotes twice a day, and the manager gets the team's daily close.",
+    "stack": [
+     "Python",
+     "pandas",
+     "SQL Server",
+     "WhatsApp Cloud API"
+    ]
+   }
+  },
+  "ruta-clara": {
+   "cat": "auto",
+   "image": "ruta-clara.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Ruta Clara",
+    "tag": "Logística y mapas",
+    "desc": "Rutas de entrega calle por calle con costo por giro, restricciones por unidad, plan de carga, GPS del chofer y seguimiento al cliente.",
+    "stack": [
+     "Node.js",
+     "React",
+     "MapLibre",
+     "OpenStreetMap",
+     "Grafos / Graphs"
+    ]
+   },
+   "en": {
+    "title": "Ruta Clara",
+    "tag": "Logistics and maps",
+    "desc": "Street-level delivery routes with per-turn costs, vehicle restrictions, loading plans, driver GPS and customer tracking.",
+    "stack": [
+     "Node.js",
+     "React",
+     "MapLibre",
+     "OpenStreetMap",
+     "Grafos / Graphs"
+    ]
+   }
+  },
+  "nucleo": {
+   "cat": "web",
+   "image": "nucleo.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Núcleo · Tu negocio en una pantalla",
+    "tag": "Gestión de negocio",
+    "desc": "ERP sin servidores para un negocio de eventos: citas sincronizadas en dos sentidos con Google Calendar, cotizaciones en PDF, proveedores, gastos y reportes.",
+    "stack": [
+     "React",
+     "Vite",
+     "Firebase",
+     "Firestore",
+     "Cloud Functions",
+     "Express",
+     "Google Calendar API",
+     "OAuth 2.0"
+    ]
+   },
+   "en": {
+    "title": "Núcleo · Your business in one screen",
+    "tag": "Business management",
+    "desc": "Serverless ERP for an events business: appointments synced both ways with Google Calendar, PDF quotes, suppliers, expenses and reports.",
+    "stack": [
+     "React",
+     "Vite",
+     "Firebase",
+     "Firestore",
+     "Cloud Functions",
+     "Express",
+     "Google Calendar API",
+     "OAuth 2.0"
+    ]
+   }
+  },
+  "vertice": {
+   "cat": "web",
+   "image": "vertice.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Vértice · App a la medida",
+    "tag": "App de gestión",
+    "desc": "Gestión de obra full-stack y offline-first: presupuestos, cotizaciones por partida, avances con fotos y solicitudes de pago que validan reglas en el servidor.",
+    "stack": [
+     "React",
+     "TypeScript",
+     "Dexie (IndexedDB)",
+     "FastAPI",
+     "PostgreSQL",
+     "Alembic",
+     "JWT",
+     "Docker"
+    ]
+   },
+   "en": {
+    "title": "Vértice · A custom-built app",
+    "tag": "Management app",
+    "desc": "Full-stack, offline-first construction management: budgets, quotes by line item, progress with photos and payment requests checked by server rules.",
+    "stack": [
+     "React",
+     "TypeScript",
+     "Dexie (IndexedDB)",
+     "FastAPI",
+     "PostgreSQL",
+     "Alembic",
+     "JWT",
+     "Docker"
+    ]
+   }
+  },
+  "vitrina": {
+   "cat": "web",
+   "image": "vitrina.jpg",
+   "svg": null,
+   "search_extra": "e-commerce ecommerce",
+   "es": {
+    "title": "Vitrina · Tu tienda en internet",
+    "tag": "Tienda en línea",
+    "desc": "Tienda en línea completa: catálogo por categorías, buscador al instante, reseñas, carrito con descuentos, checkout y precios y existencias desde el ERP.",
+    "stack": [
+     "React",
+     "Vite",
+     "Express",
+     "SQL Server",
+     "JWT",
+     "Mercado Pago",
+     "PWA"
+    ]
+   },
+   "en": {
+    "title": "Vitrina · Your online store",
+    "tag": "Online store",
+    "desc": "Complete online store: category catalog, instant search, reviews, a cart with discounts, checkout, and prices and stock synced from the ERP.",
+    "stack": [
+     "React",
+     "Vite",
+     "Express",
+     "SQL Server",
+     "JWT",
+     "Mercado Pago",
+     "PWA"
+    ]
+   }
+  },
+  "pulso": {
+   "cat": "web",
+   "image": "pulso.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Pulso · Encuestas sin internet",
+    "tag": "Encuestas",
+    "desc": "Encuestas de satisfacción en modo kiosco que funcionan sin señal: se guardan en el dispositivo, se sincronizan solas y llegan a un panel en tiempo real.",
+    "stack": [
+     "React",
+     "TypeScript",
+     "Dexie (IndexedDB)",
+     "PWA",
+     "Express",
+     "Prisma",
+     "SQL Server",
+     "Socket.io"
+    ]
+   },
+   "en": {
+    "title": "Pulso · Offline-first surveys",
+    "tag": "Surveys",
+    "desc": "Kiosk-mode satisfaction surveys that work with no signal: saved on the device, synced automatically and shown on a real-time dashboard.",
+    "stack": [
+     "React",
+     "TypeScript",
+     "Dexie (IndexedDB)",
+     "PWA",
+     "Express",
+     "Prisma",
+     "SQL Server",
+     "Socket.io"
+    ]
+   }
+  },
+  "festo": {
+   "cat": "auto",
+   "image": "festo.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Festo · Felicita cumpleaños solo",
+    "tag": "Automatización",
+    "desc": "Cada mañana revisa quién cumple años y le envía por WhatsApp una felicitación con tarjeta. Reintenta a mediodía sin duplicar.",
+    "stack": [
+     "Node.js",
+     "Docker",
+     "Baileys",
+     "React"
+    ]
+   },
+   "en": {
+    "title": "Festo · Automatic birthday wishes",
+    "tag": "Automation",
+    "desc": "Every morning it checks whose birthday it is and sends a WhatsApp greeting with a card. Retries at midday without duplicates.",
+    "stack": [
+     "Node.js",
+     "Docker",
+     "Baileys",
+     "React"
+    ]
+   }
+  },
+  "myaccountant": {
+   "cat": "web",
+   "image": "myaccountant.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "MyAccountant · Tus finanzas en orden",
+    "tag": "App de finanzas personales",
+    "desc": "PWA de finanzas personales por quincena: sobres 50/30/20, límite diario con reserva, gastos fijos, avisos y mascotas 3D que crecen con tu ahorro.",
+    "stack": [
+     "React",
+     "Vite",
+     "Firebase",
+     "Firestore",
+     "Cloud Functions",
+     "PWA",
+     "Capacitor",
+     "Three.js"
+    ]
+   },
+   "en": {
+    "title": "MyAccountant · Your money, in order",
+    "tag": "Personal finance app",
+    "desc": "Personal finance PWA by pay period: 50/30/20 envelopes, a daily limit with a reserve, bills, reminders and 3D pets that grow with your savings.",
+    "stack": [
+     "React",
+     "Vite",
+     "Firebase",
+     "Firestore",
+     "Cloud Functions",
+     "PWA",
+     "Capacitor",
+     "Three.js"
+    ]
+   }
+  },
+  "juego-construccion": {
+   "cat": "hardware",
+   "image": "juego-construccion.jpg",
+   "svg": null,
+   "search_extra": "videojuego game",
+   "es": {
+    "title": "Obra Maestra MN",
+    "tag": "Videojuego · Unity & WebGL",
+    "desc": "Plataformas 2D en Unity compilado a WebGL: junta material en orden de obra, abre sobres de acabados y termina tu casa. PWA con ranking.",
+    "stack": [
+     "Unity 6",
+     "C#",
+     "WebGL",
+     "WebAssembly",
+     "Supabase",
+     "PWA"
+    ]
+   },
+   "en": {
+    "title": "Obra Maestra MN",
+    "tag": "Video Game · Unity & WebGL",
+    "desc": "Unity 2D platformer compiled to WebGL: gather materials in building order, open finish packs and complete your house. PWA with leaderboard.",
+    "stack": [
+     "Unity 6",
+     "C#",
+     "WebGL",
+     "WebAssembly",
+     "Supabase",
+     "PWA"
+    ]
+   }
+  },
+  "ourway": {
+   "cat": "hardware",
+   "image": "ourway.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Ourway",
+    "tag": "Atlas y viajes 3D",
+    "desc": "Atlas privado de viajes: un globo 3D baja a un mapa donde la ruta se reconstruye sola con la ubicación y hora de tus fotos.",
+    "stack": [
+     "React",
+     "Three.js",
+     "MapLibre GL",
+     "Firebase",
+     "Vite"
+    ]
+   },
+   "en": {
+    "title": "Ourway",
+    "tag": "3D travel atlas",
+    "desc": "Private travel atlas: a 3D globe drops into a map where the route rebuilds itself from your photos' location and time.",
+    "stack": [
+     "React",
+     "Three.js",
+     "MapLibre GL",
+     "Firebase",
+     "Vite"
+    ]
+   }
+  },
+  "totem": {
+   "cat": "hardware",
+   "image": "totem.jpg",
+   "svg": null,
+   "search_extra": "",
+   "es": {
+    "title": "Totem · Controla tu pantalla espectacular",
+    "tag": "Pantallas digitales",
+    "desc": "Cartelería digital: el tótem muestra un video según el clima con mensaje promocional; textos, horarios y videos se manejan desde el celular.",
+    "stack": [
+     "Electron",
+     "React",
+     "React Native",
+     "Firebase",
+     "OpenWeatherMap"
+    ]
+   },
+   "en": {
+    "title": "Totem · Control your billboard screen",
+    "tag": "Digital signage",
+    "desc": "Digital signage: the totem plays a weather-matched video with a promo message; text, schedules and videos are managed from a phone.",
+    "stack": [
+     "Electron",
+     "React",
+     "React Native",
+     "Firebase",
+     "OpenWeatherMap"
+    ]
+   }
+  },
+  "marquesina": {
+   "cat": "web",
+   "image": null,
+   "svg": "marquesina",
+   "search_extra": "",
+   "es": {
+    "title": "Landing page · Portafolio audiovisual",
+    "tag": "Sitio web · Landing page",
+    "desc": "Landing page y portafolio audiovisual en producción: portada tipo cartelera, filas de videos con vista previa, reproductor y SEO.",
+    "stack": [
+     "HTML",
+     "CSS",
+     "JavaScript",
+     "FFmpeg",
+     "GitHub Pages"
+    ]
+   },
+   "en": {
+    "title": "Landing page · Audiovisual portfolio",
+    "tag": "Website · Landing page",
+    "desc": "Live landing page and audiovisual portfolio: billboard hero, video rows with hover previews, integrated player and SEO.",
+    "stack": [
+     "HTML",
+     "CSS",
+     "JavaScript",
+     "FFmpeg",
+     "GitHub Pages"
+    ]
+   }
+  }
+ },
+ "meta": {
+  "es": {
+   "title": "Emilio Fonseca — AI Engineer · Agentes de IA, LLMs y machine learning",
+   "site_description": "Portafolio de Emilio Fonseca, AI Engineer: agentes de IA, LLMs y machine learning aplicado al negocio.",
+   "person_description": "AI Engineer en MN Home Center. Diseñó y construyó Chek, la plataforma gamificada de ventas con IA que convierte los datos del ERP en misiones diarias para los asesores.",
+   "itemlist_name": "Proyectos de Emilio Fonseca"
+  },
+  "en": {
+   "title": "Emilio Fonseca — AI Engineer · AI agents, LLMs and machine learning",
+   "site_description": "Portfolio of Emilio Fonseca, AI Engineer: AI agents, LLMs and machine learning applied to business.",
+   "person_description": "AI Engineer at MN Home Center. He designed and built Chek, the gamified AI sales platform that turns ERP data into daily missions for sales reps.",
+   "itemlist_name": "Projects by Emilio Fonseca"
+  }
+ },
+ "knows_about": [
+  "AI agents",
+  "Large language models (LLMs)",
+  "Model Context Protocol (MCP)",
+  "Tool calling",
+  "Machine learning",
+  "Predictive modeling",
+  "Recommender systems",
+  "Retrieval-augmented generation (RAG)",
+  "LLM quantization (GPTQ)",
+  "Python",
+  "FastAPI",
+  "Node.js",
+  "SQL Server",
+  "Google Cloud (GCP)",
+  "Docker",
+  "Playwright"
+ ],
+ "faq": {
+  "es": [
+   {
+    "q": "¿Quién es Emilio Fonseca?",
+    "a": "Emilio Fonseca es AI Engineer en MN Home Center, una cadena de retail de materiales y acabados en Tamaulipas, México. Lleva la inteligencia artificial de la idea a producción: agentes con LLMs, modelos predictivos y sistemas de recomendación conectados al ERP y usados a diario por el equipo de ventas."
+   },
+   {
+    "q": "¿Qué es Chek?",
+    "a": "Chek es la plataforma gamificada de ventas con IA que Emilio diseñó y construyó en MN Home Center. Convierte los datos del ERP en misiones diarias para los asesores, prioriza con modelos predictivos qué clientes y cotizaciones atender primero y sugiere productos complementarios con un sistema de recomendación."
+   },
+   {
+    "q": "¿Qué otros proyectos de IA ha desarrollado?",
+    "a": "CORA (asistente de IA por WhatsApp con RAG y conexión al ERP), Inferencia eficiente (laboratorio de cuantización GPTQ de LLMs para GPUs de 4 GB), Dexter (configurador de ecosistema para agentes de IA con memoria persistente, 46+ skills y servidores MCP), Lumen (BI conversacional que convierte preguntas en SQL), Dino AI (visión por computadora y aprendizaje por refuerzo con DQN) y el predictor del Mundial 2026 (Elo, Dixon-Coles, XGBoost y simulación Monte Carlo)."
+   },
+   {
+    "q": "¿Cómo contactar a Emilio Fonseca?",
+    "a": "Por WhatsApp al +52 833 127 3591, por correo a emilio656565@outlook.com o por LinkedIn. Su CV está en https://emiliougarte65.github.io/portafolio-web/cv/."
+   }
+  ],
+  "en": [
+   {
+    "q": "Who is Emilio Fonseca?",
+    "a": "Emilio Fonseca is an AI Engineer at MN Home Center, a building-materials and finishes retail chain in Tamaulipas, Mexico. He takes AI from idea to production: LLM agents, predictive models and recommender systems connected to the ERP and used every day by the sales team."
+   },
+   {
+    "q": "What is Chek?",
+    "a": "Chek is the gamified AI sales platform Emilio designed and built at MN Home Center. It turns ERP data into daily missions for sales reps, uses predictive models to rank which customers and quotes to handle first, and suggests complementary products with a recommender system."
+   },
+   {
+    "q": "What other AI projects has he built?",
+    "a": "CORA (a WhatsApp AI assistant with RAG and an ERP connection), Efficient inference (a GPTQ LLM quantization lab for 4 GB GPUs), Dexter (an ecosystem configurator for AI agents with persistent memory, 46+ skills and MCP servers), Lumen (conversational BI that turns questions into SQL), Dino AI (computer vision and reinforcement learning with DQN) and the 2026 World Cup predictor (Elo, Dixon-Coles, XGBoost and Monte Carlo simulation)."
+   },
+   {
+    "q": "How can I contact Emilio Fonseca?",
+    "a": "On WhatsApp at +52 833 127 3591, by email at emilio656565@outlook.com or on LinkedIn. His CV is at https://emiliougarte65.github.io/portafolio-web/cv/en/."
+   }
+  ]
+ }
+}

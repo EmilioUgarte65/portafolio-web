@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Obra Maestra MN · Unity &amp; WebGL Game · Emilio Fonseca</title>
-  <meta name="description" content="Obra Maestra MN: 2D construction and resource gathering game. Developed with Unity, compiled to WebGL/WASM and playable directly on mobile and web.">
+  <meta name="description" content="Obra Maestra MN: 2D construction and resource gathering game. Developed with Unity, compiled to WebGL/WASM to run in the browser on phone or PC.">
   <link rel="icon" href="../../../assets/web-dev-eyes.svg">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
   <link rel="stylesheet" href="../../../assets/showcase-original.css">
@@ -70,12 +70,12 @@
   <link rel="author" type="text/plain" href="https://emiliougarte65.github.io/portafolio-web/humans.txt" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (Full-Stack &amp; AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture, benchmarks, and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
+  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
   <meta name="ICBM" content="22.2558, -97.8686" />
-  <meta name="keywords" content="Obra Maestra MN, Unity 6, C#, WebGL, WebAssembly, Supabase, PWA, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, Desarrollador Full-Stack, IA" />
+  <meta name="keywords" content="Obra Maestra MN, Unity 6, C#, WebGL, WebAssembly, Supabase, PWA, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, AI Engineer, IA" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Emilio Fonseca — Portfolio" />
   <meta property="og:title" content="Obra Maestra MN · Emilio Fonseca" />
@@ -122,7 +122,7 @@
         "@type": "Person",
         "@id": "https://emiliougarte65.github.io/portafolio-web/#person",
         "name": "Emilio Fonseca",
-        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "jobTitle": "AI Engineer",
         "url": "https://emiliougarte65.github.io/portafolio-web/",
         "telephone": "+528331273591",
         "email": "emilio656565@outlook.com",
@@ -138,6 +138,7 @@
 }
   </script>
   <!-- SEO-GEO-AEO-END -->
+<style id="ef-strip-css">.ef-strip{border-top:1px solid color-mix(in srgb,currentColor 16%,transparent);margin-top:48px;padding:22px 0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.ef-strip .ef-wrap{width:100%;max-width:var(--maxw,1160px);box-sizing:border-box;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}.ef-strip .ef-who{margin:0;font-size:.95rem;line-height:1.4;color:inherit}.ef-strip .ef-who strong{font-weight:700}.ef-strip .ef-links{display:flex;flex-wrap:wrap;gap:8px}.ef-strip .ef-links a{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);color:inherit;font-weight:600;font-size:.9rem;line-height:1.2;text-decoration:none;background:transparent}.ef-strip .ef-links a:hover{background:color-mix(in srgb,currentColor 9%,transparent)}.ef-strip .ef-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media (max-width:520px){.ef-strip .ef-wrap{flex-direction:column;align-items:flex-start}}nav a[href*="projects/"],nav a[href*="proyectos/"]{color:var(--fg,var(--color-foreground,#1e1b4b))!important}.eyebrow{color:color-mix(in srgb,var(--primary) 55%,#000)!important}nav{background:rgba(15,23,42,.88)!important;border-bottom-color:rgba(148,163,184,.18)!important}.btn-primary{background:#C2410C!important}</style>
 </head>
 <body>
 <nav><div class="wrap"><div class="brand"><span class="mk"><img src="../../../assets/web-dev-eyes.svg" alt="" style="width:100%;height:100%;object-fit:contain"></span>Obra Maestra MN</div><div class="nav-links"><a href="#que-es">What it is</a><a href="#que-hace">Gameplay</a><a href="#ingenieria">Technology</a><a href="../../../proyectos/juego-construccion/">ES</a></div></div></nav>
@@ -146,10 +147,12 @@
   <div>
     <span class="eyebrow" style="color:var(--secondary)">WebGL Game · Unity 2D</span>
     <h1>Run the building site, gather materials <span class="grad">and finish your house</span>.</h1>
-    <p class="lead">A 2D platformer with pixel-style art, built in Unity and C#. It is compiled for the web with WebGL (hardware-accelerated graphics in the browser) and WebAssembly (compiled code that runs at near-native speed), so it plays from a link on a phone or PC, with no app store, and installs as a PWA (an app you install from the browser).</p>
-    <div class="btn-row"><a class="btn btn-ghost" href="#que-hace" style="color:#CBD5E1;border-color:var(--border)">Explore Gameplay</a></div>
+    <p class="lead">A 2D platformer with pixel-style art, built in Unity and C#. It is compiled for the web with WebGL (hardware-accelerated graphics in the browser) and WebAssembly (compiled code that runs at near-native speed), so it runs in the browser on a phone or PC, with no app store, and installs as a PWA (an app you install from the browser).</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="../../../cv/en/">View résumé</a>
+      <a class="btn btn-ghost" href="#que-hace" style="color:#CBD5E1;border-color:var(--border)">Explore Gameplay</a></div>
     <div class="stat-row"><div class="stat"><div class="n">2D</div><div class="l">Pixel-style platformer</div></div><div class="stat"><div class="n">Web</div><div class="l">No downloads</div></div><div class="stat"><div class="n">Cloud</div><div class="l">Accounts and leaderboard</div></div></div>
-    <p style="color:var(--muted);font-size:.85rem;margin-top:20px">Full public game · No store install needed · Play free on phone or desktop browser</p>
+    <p style="color:var(--muted);font-size:.85rem;margin-top:20px">Video game project · technical overview, no public demo</p>
   </div>
   <div class="mock"><div class="game-banner"><img src="../../../assets/previews/juego-construccion.jpg" alt="Obra Maestra MN · Gameplay screenshot"></div></div>
 </div></header>
@@ -187,7 +190,7 @@
 <section id="un-dia" class="alt"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Step by step</span><h2>How a session works</h2></div>
   <div class="flow">
-    <div class="step"><h4>Open a link</h4><p>It starts from a link or a QR code and you play as a guest; an account is optional.</p></div>
+    <div class="step"><h4>Frictionless entry</h4><p>It opens in the browser with nothing to install, and you enter as a guest; an account is optional.</p></div>
     <div class="step"><h4>Run the level</h4><p>Jump, climb ladders and scaffolding, dodge the buckets and collect materials in building order: gravel, rebar and cement.</p></div>
     <div class="step"><h4>Collect the reward</h4><p>At the end, a prize wheel multiplies the reward. Money opens packs of finishes and album cards.</p></div>
     <div class="step"><h4>Finish your house</h4><p>Place the materials stage by stage and decorate with finishes; publish it and compare it on the leaderboard.</p></div>
@@ -220,7 +223,7 @@
     <div class="cell">
       <span class="stat-badge badge-green">Accounts</span>
       <h3>Frictionless saving</h3>
-      <p>Play as a guest or sign up with email and password or a magic link (a sign-in link, no password). Creating an account keeps your progress.</p>
+      <p>Players can stay as guests or sign up with email and password or a magic link (a sign-in link, no password). Creating an account keeps your progress.</p>
     </div>
     <div class="cell">
       <span class="stat-badge badge-orange">Mobile first</span>
@@ -231,7 +234,7 @@
 </div></section>
 
 <section id="ingenieria" class="alt"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Engineering</span><h2>WebGL optimization for play-from-a-link</h2><p>When a game is shared by link, loading time decides whether people stay to play.</p></div>
+  <div class="sec-head"><span class="eyebrow">Engineering</span><h2>WebGL optimization for fast browser loading</h2><p>When a game opens in the browser, loading time decides whether people stay to play.</p></div>
   <div class="specs">
     <div class="spec"><span class="dot"></span><div><h4>Unity 6 with 2D rendering (URP)</h4><p>URP is Unity's lightweight render pipeline. Core logic (generator, recipe, prize wheel) lives in plain C# classes with no engine dependencies, so it can be tested on its own.</p></div></div>
     <div class="spec"><span class="dot"></span><div><h4>Generator identical to its prototype</h4><p>The generator was first designed in Python and ported to C#. A fingerprint test (FNV, a fast checksum) proves both produce the same level, bit for bit.</p></div></div>
@@ -243,5 +246,6 @@
 </div></section>
 
 
-<footer><div class="wrap"><div class="brand">Web Dev-Eyes · Obra Maestra MN</div><a class="back" href="../../../en/">← Back to projects</a></div></footer>
+<div class="ef-strip" role="complementary" aria-label="Project author"><div class="ef-wrap"><p class="ef-who"><strong>Emilio Fonseca</strong> · AI Engineer</p><div class="ef-links"><a href="../../../cv/en/">View résumé</a><a href="../../../en/#contacto">Contact</a><a href="../../../en/#proyectos">← Portfolio</a></div></div></div>
+<footer><div class="wrap"><div class="brand">Emilio Fonseca · Obra Maestra MN</div></div></footer>
 </body></html>

@@ -122,8 +122,8 @@
   },
   {
     "slug": "distrito",
-    "name": "Distrito",
-    "category": "web",
+    "name": "Chek",
+    "category": "ia",
     "kind": "city",
     "stack": [
       "Python",

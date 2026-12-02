@@ -6,7 +6,7 @@ COPIA el CV de AI Engineer, que es la fuente de verdad y vive fuera del repo en
   ../CV-AI-Engineer-2026-12-02/   (carpeta hermana de portafolio-web)
 y deja en cv/:
   - Emilio-Fonseca-CV-AI-Engineer-ES.pdf / -EN.pdf   (rutas nuevas)
-  - Emilio-Fonseca-CV-ES.pdf, -EN.pdf, -ES-modern.pdf, -EN-modern.pdf y _new.pdf (ES)
+  - Emilio-Fonseca-CV-ES.pdf, -EN.pdf, -ES-modern.pdf y -EN-modern.pdf
     (rutas públicas viejas: así los enlaces antiguos reciben el CV nuevo)
   - resume.json (EN) y resume.es.json (ES)           (JSON Resume)
   - cv-ai-engineer-es.md / -en.md                    (perfil completo + FAQ de reclutadores,
@@ -31,7 +31,7 @@ OUT = ROOT / 'cv'
 # Destinos de cada PDF dentro de cv/
 PDF_TARGETS = {
     'ES': ['Emilio-Fonseca-CV-AI-Engineer-ES.pdf', 'Emilio-Fonseca-CV-ES.pdf',
-           'Emilio-Fonseca-CV-ES-modern.pdf', '_new.pdf'],
+           'Emilio-Fonseca-CV-ES-modern.pdf'],   # _new.pdf se retiró el 2-dic-2026: nada lo enlazaba
     'EN': ['Emilio-Fonseca-CV-AI-Engineer-EN.pdf', 'Emilio-Fonseca-CV-EN.pdf',
            'Emilio-Fonseca-CV-EN-modern.pdf'],
 }

@@ -136,12 +136,12 @@
   },
   {
     "href": "projects/distrito/",
-    "badge": "● Demo",
+    "badge": "",
     "image": "../assets/previews/distrito.jpg",
-    "alt": "Distrito",
-    "tag": "AI sales gamification",
-    "title": "Distrito",
-    "description": "Sales gamification PWA for store reps: missions, leagues, a 3D pet and rewards, with customers prioritized by RFM and a predictive model over the ERP."
+    "alt": "Chek · AI sales platform",
+    "tag": "MN Home Center · AI for sales",
+    "title": "Chek · AI sales platform",
+    "description": "Gamified AI sales platform I designed and built at MN Home Center: it turns ERP data into daily missions for sales reps, with predictive models and a recommendation system."
   },
   {
     "href": "projects/ruta-clara/",

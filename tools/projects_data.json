@@ -136,12 +136,12 @@
   },
   {
     "href": "proyectos/distrito/",
-    "badge": "● Demo",
+    "badge": "",
     "image": "assets/previews/distrito.jpg",
-    "alt": "Distrito",
-    "tag": "Gamificación de ventas con IA",
-    "title": "Distrito",
-    "description": "PWA de gamificación de ventas para asesores: misiones, ligas, mascota 3D y premios, con clientes priorizados por RFM y un modelo predictivo sobre el ERP."
+    "alt": "Chek · Plataforma de ventas con IA",
+    "tag": "MN Home Center · IA aplicada a ventas",
+    "title": "Chek · Plataforma de ventas con IA",
+    "description": "Plataforma gamificada de ventas con IA que diseñé y construí en MN Home Center: convierte los datos del ERP en misiones diarias para los asesores, con modelos predictivos y un sistema de recomendación."
   },
   {
     "href": "proyectos/ruta-clara/",

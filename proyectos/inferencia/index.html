@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Inferencia eficiente · Laboratorio de IA · Emilio Fonseca</title>
-  <meta name="description" content="Investigación y benchmarking en optimización de LLMs para hardware limitado: compresión INT4/INT3/INT2, GPTQ, Lloyd-Max y parches Low-Rank para romper.">
+  <meta name="description" content="Laboratorio de cuantización de LLMs en una GPU de laptop de 4 GB: con GPTQ, INT4 e INT3 quedan casi sin pérdida en el modelo de laboratorio; INT2 mejora mucho (de 2,588× a 12.45×), pero aún pierde calidad.">
   <link rel="icon" href="../../assets/web-dev-eyes.svg">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
   <link rel="stylesheet" href="../../assets/showcase-original.css">
@@ -69,21 +69,21 @@
   <link rel="author" type="text/plain" href="https://emiliougarte65.github.io/portafolio-web/humans.txt" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (Full-Stack &amp; AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture, benchmarks, and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
+  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
   <meta name="ICBM" content="22.2558, -97.8686" />
-  <meta name="keywords" content="Inferencia eficiente, Python, PyTorch, CUDA, GPTQ, Ollama, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, Desarrollador Full-Stack, IA" />
+  <meta name="keywords" content="Inferencia eficiente, Python, PyTorch, CUDA, GPTQ, Ollama, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, AI Engineer, IA" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Emilio Fonseca — Portfolio" />
   <meta property="og:title" content="Inferencia eficiente · Emilio Fonseca" />
-  <meta property="og:description" content="Laboratorio de cuantización de LLMs para GPUs de 4 GB: GPTQ deja INT4 e INT3 casi sin pérdida y rompe el muro de INT2 (de 2,588× a 12.45×)." />
+  <meta property="og:description" content="Laboratorio de cuantización de LLMs en una GPU de laptop de 4 GB: con GPTQ, INT4 e INT3 quedan casi sin pérdida en el modelo de laboratorio; INT2 mejora mucho (de 2,588× a 12.45×), pero aún pierde calidad." />
   <meta property="og:url" content="https://emiliougarte65.github.io/portafolio-web/proyectos/inferencia/" />
   <meta property="og:image" content="https://emiliougarte65.github.io/portafolio-web/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Inferencia eficiente · Emilio Fonseca" />
-  <meta name="twitter:description" content="Laboratorio de cuantización de LLMs para GPUs de 4 GB: GPTQ deja INT4 e INT3 casi sin pérdida y rompe el muro de INT2 (de 2,588× a 12.45×)." />
+  <meta name="twitter:description" content="Laboratorio de cuantización de LLMs en una GPU de laptop de 4 GB: con GPTQ, INT4 e INT3 quedan casi sin pérdida en el modelo de laboratorio; INT2 mejora mucho (de 2,588× a 12.45×), pero aún pierde calidad." />
   <meta name="twitter:image" content="https://emiliougarte65.github.io/portafolio-web/og-cover.png" />
   <script type="application/ld+json">
 {
@@ -110,7 +110,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://emiliougarte65.github.io/portafolio-web/proyectos/inferencia/#software",
       "name": "Inferencia eficiente",
-      "description": "Laboratorio de cuantización de LLMs para GPUs de 4 GB: GPTQ deja INT4 e INT3 casi sin pérdida y rompe el muro de INT2 (de 2,588× a 12.45×).",
+      "description": "Laboratorio de cuantización de LLMs en una GPU de laptop de 4 GB: con GPTQ, INT4 e INT3 quedan casi sin pérdida en el modelo de laboratorio; INT2 mejora mucho (de 2,588× a 12.45×), pero aún pierde calidad.",
       "url": "https://emiliougarte65.github.io/portafolio-web/proyectos/inferencia/",
       "image": "https://emiliougarte65.github.io/portafolio-web/og-cover.png",
       "applicationCategory": "IA & Machine Learning",
@@ -121,7 +121,7 @@
         "@type": "Person",
         "@id": "https://emiliougarte65.github.io/portafolio-web/#person",
         "name": "Emilio Fonseca",
-        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "jobTitle": "AI Engineer",
         "url": "https://emiliougarte65.github.io/portafolio-web/",
         "telephone": "+528331273591",
         "email": "emilio656565@outlook.com",
@@ -137,6 +137,7 @@
 }
   </script>
   <!-- SEO-GEO-AEO-END -->
+<style id="ef-strip-css">.ef-strip{border-top:1px solid color-mix(in srgb,currentColor 16%,transparent);margin-top:48px;padding:22px 0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.ef-strip .ef-wrap{width:100%;max-width:var(--maxw,1160px);box-sizing:border-box;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}.ef-strip .ef-who{margin:0;font-size:.95rem;line-height:1.4;color:inherit}.ef-strip .ef-who strong{font-weight:700}.ef-strip .ef-links{display:flex;flex-wrap:wrap;gap:8px}.ef-strip .ef-links a{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);color:inherit;font-weight:600;font-size:.9rem;line-height:1.2;text-decoration:none;background:transparent}.ef-strip .ef-links a:hover{background:color-mix(in srgb,currentColor 9%,transparent)}.ef-strip .ef-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media (max-width:520px){.ef-strip .ef-wrap{flex-direction:column;align-items:flex-start}}nav a[href*="projects/"],nav a[href*="proyectos/"]{color:var(--fg,var(--color-foreground,#1e1b4b))!important}.eyebrow{color:color-mix(in srgb,var(--primary) 55%,#000)!important}nav{background:rgba(15,23,42,.88)!important;border-bottom-color:rgba(148,163,184,.18)!important}.hero .btn-primary{background:#4F46E5!important}.hero h1 .grad{background:linear-gradient(120deg,#A5B4FC,#C4B5FD)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}</style>
 </head>
 <body>
   <nav>
@@ -160,11 +161,11 @@
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow" style="color:var(--secondary)">Investigación &amp; Benchmarking de IA</span>
-        <h1>Rompiendo el muro de VRAM: <span class="grad">modelos potentes con menos cómputo</span>.</h1>
+        <h1>Cuantizar LLMs para GPUs con poca memoria, <span class="grad">midiendo cuánto se pierde en cada bit</span>.</h1>
         <p class="lead">Laboratorio de investigación aplicada para correr LLMs (modelos de lenguaje grandes, la IA que genera texto) en una laptop con GPU de 4 GB de VRAM, la memoria de la tarjeta de video. La herramienta central es la cuantización: guardar cada peso del modelo con menos bits para que ocupe menos, midiendo en cada paso cuánta calidad se pierde.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#resultados">Ver tabla de resultados</a>
-          <a class="btn btn-ghost" href="../../" style="color:#CBD5E1;border-color:var(--border)">← Volver al portafolio</a>
+          <a class="btn btn-ghost" href="../../#proyectos" style="color:#CBD5E1;border-color:var(--border)">← Volver al portafolio</a>
         </div>
         <p style="color:var(--muted);font-size:.85rem;margin-top:20px">Banco de pruebas reproducible · PyTorch 2.6 CUDA + Ollama · GPU NVIDIA RTX 3050 Laptop</p>
       </div>
@@ -190,7 +191,7 @@
             </div>
             <div>
               <div style="font-size:1.2rem;font-weight:700;color:#C084FC">12.45× PPL</div>
-              <div style="font-size:0.75rem;color:var(--muted)">INT2 (antes 2,588×)</div>
+              <div style="font-size:0.75rem;color:var(--muted)">INT2, aún no usable (antes 2,588×)</div>
             </div>
           </div>
         </div>
@@ -298,7 +299,7 @@
 
         <div class="cell">
           <span class="stat-badge badge-purple">Hallazgo 4 · El muro de INT2</span>
-          <h3>Amortiguar el error rompe el muro</h3>
+          <h3>Amortiguar el error estabiliza INT2</h3>
           <p>A 2 bits, GPTQ diverge (22,820×): la compensación amplifica el error en vez de cancelarlo. Saturar esa retroalimentación a ±2.5σ (desviaciones estándar) lo estabiliza: de 288×, el mejor intento previo, a <b>12.45×</b> en 2 bits limpios. La idea salió de un enjambre de 40 agentes de IA que probaron métodos en paralelo.</p>
         </div>
 
@@ -361,7 +362,7 @@
               <td>508×</td>
               <td>22,820× (diverge)</td>
               <td class="highlight-cell">12.45× (GPTQ + clipping)</td>
-              <td><span class="stat-badge badge-blue">Muro roto, aún con pérdida</span></td>
+              <td><span class="stat-badge badge-blue">Mejora grande, aún con pérdida</span></td>
             </tr>
             <tr>
               <td style="color:var(--fg);font-weight:700">INT2 + parche (2.33–3.33 bits)</td>
@@ -376,7 +377,7 @@
       </div>
 
       <div style="margin-top:24px;background:rgba(99,102,241,0.08);border:1px solid rgba(99,102,241,0.25);border-radius:12px;padding:16px 20px;font-size:0.875rem;color:#CBD5E1">
-        <b>Conclusión honesta:</b> con GPTQ, INT4 e INT3 quedan prácticamente sin pérdida, así que un 7B a 3 bits (~2.6–3 GB) ya cabría en 4 GB. A 2 bits el muro se rompió (de 2,588× a 12.45×), pero todavía hay pérdida. La proyección de <b>~2.4 GB a ~2.7 bits</b> depende del parche de bajo rango, que aún no está validado con texto nuevo en un 7B.
+        <b>Conclusión honesta:</b> con GPTQ, INT4 e INT3 quedan prácticamente sin pérdida, así que un 7B a 3 bits (~2.6–3 GB) ya cabría en 4 GB. A 2 bits la pérdida bajó mucho (de 2,588× a 12.45×), pero todavía no es usable. La proyección de <b>~2.4 GB a ~2.7 bits</b> depende del parche de bajo rango, que aún no está validado con texto nuevo en un 7B.
       </div>
     </div>
   </section>
@@ -422,18 +423,14 @@
       <div class="cta-card" style="background:var(--card-bg);border:1px solid var(--border);">
         <h2>Ingeniería aplicada a la eficiencia</h2>
         <p style="color:var(--muted)">De la matemática (Hessianas, factorización de Cholesky, rotaciones ortogonales, retículas) a mediciones en hardware real, con los resultados negativos a la vista.</p>
-        <div class="btn-row" style="justify-content:center">
-          <a class="btn btn-primary" href="../../#contacto">Contactar</a>
-          <a class="btn btn-ghost" href="../../" style="color:#CBD5E1;border-color:var(--border)">Volver a los proyectos</a>
-        </div>
       </div>
     </div>
   </section>
 
+<div class="ef-strip" role="complementary" aria-label="Autor del proyecto"><div class="ef-wrap"><p class="ef-who"><strong>Emilio Fonseca</strong> · AI Engineer</p><div class="ef-links"><a href="../../cv/">Ver CV</a><a href="../../#contacto">Contacto</a><a href="../../#proyectos">← Portafolio</a></div></div></div>
   <footer>
     <div class="wrap">
-      <div class="brand">Web Dev-Eyes · Inferencia eficiente</div>
-      <a class="back" href="../../" style="color:var(--muted)">← Volver a los proyectos</a>
+      <div class="brand">Emilio Fonseca · Inferencia eficiente</div>
     </div>
   </footer>
 </body>

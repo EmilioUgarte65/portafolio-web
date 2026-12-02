@@ -6,7 +6,7 @@
     "email": "emilio656565@outlook.com",
     "phone": "+52 833 127 3591",
     "url": "https://emiliougarte65.github.io/portafolio-web/en/",
-    "summary": "AI Engineer who takes artificial intelligence from idea to production at a retail chain: LLM agents (Claude, GPT, MCP, tool calling), predictive models and recommender systems wired into the ERP and used every day by the sales team. I designed and built Chek, an AI-powered gamified platform that generated a considerable amount of sales in its first month. I work end to end: I frame the problem with management and users, design the data and architecture, build backend and frontend, measure impact with control groups and ship with automated tests.",
+    "summary": "AI Engineer who takes artificial intelligence from idea to production at a retail chain: LLM agents (Claude, GPT, MCP, tool calling), predictive models and recommender systems wired into the ERP and used every day by the sales team. I designed and built Chek, the AI-powered gamified sales platform the sales team uses every day. I work end to end: I frame the problem with management and users, design the data and architecture, build backend and frontend, measure impact with control groups and ship with automated tests.",
     "location": {
       "city": "Tampico",
       "region": "Tamaulipas",
@@ -35,7 +35,7 @@
         "Chek, AI-powered sales platform: designed, built and run a gamified PWA that turns ERP data into daily missions for the sales reps of the whole chain, with dashboards for management, store managers, team leads and category leads. In its first month it generated a considerable amount of sales from customers worked through the app.",
         "Machine learning in production: predictive models (logistic regression with numpy) retrained every morning that rank which customers and quotes to work first; validated on out-of-sample months.",
         "Recommender system for complementary products per quote (co-purchase of similar tickets, catalog links and store stock) with a control group to measure true incremental sales; the suggestion goes in the customer's WhatsApp message.",
-        "AI agents: a 24/7 AI assistant on WhatsApp Business; an LLM research agent with web search that finds construction projects and contractors and matches them against the ERP customer base; multi-agent orchestration (Claude Code, MCP) for development, testing and operations.",
+        "AI agents: an always-on AI assistant on WhatsApp Business; an LLM research agent with web search that finds construction projects and contractors and matches them against the ERP customer base; multi-agent orchestration (Claude Code, MCP) for development, testing and operations.",
         "Data and integration: LS Central / Business Central ERP (SQL Server), read-only with scheduled syncs, per-rep sales attribution and frozen monthly snapshots for auditable reporting.",
         "Quality and delivery: Docker QA environment, automated tests, visual checks with Playwright, releases with backup and dry run on a Linux VPS with Nginx, and technical documentation of the project."
       ]
@@ -51,6 +51,24 @@
     }
   ],
   "projects": [
+    {
+      "name": "CORA · Conversational AI",
+      "description": "Customer-service assistant over messaging: understands text, voice and images, searches the catalog with RAG and recommends products.",
+      "keywords": [
+        "LLMs",
+        "vector RAG",
+        "WhatsApp Business API"
+      ]
+    },
+    {
+      "name": "Local LLM inference",
+      "description": "Research lab measuring the quality lost when quantizing LLMs (GPTQ, Lloyd-Max, low-rank patches) to run them on consumer GPUs with little memory.",
+      "keywords": [
+        "PyTorch",
+        "CUDA",
+        "GPTQ quantization"
+      ]
+    },
     {
       "name": "Dexter",
       "description": "Open-source agent platform with routing across LLM providers, persistent memory and skills.",
@@ -72,16 +90,18 @@
       ]
     },
     {
-      "name": "Brújula · BI over WhatsApp",
-      "description": "Daily KPIs to sales reps and a management close-out, sent automatically over WhatsApp.",
+      "name": "World Cup Predictor (ML)",
+      "description": "Probabilistic engine combining Elo ratings over a broad match history, XGBoost and Monte Carlo tournament simulation.",
       "keywords": [
-        "WhatsApp Business API",
-        "automation"
+        "Python",
+        "XGBoost",
+        "Elo",
+        "Monte Carlo"
       ]
     },
     {
       "name": "Computer vision for portraits",
-      "description": "Automatic portrait cut-outs with segmentation and face detection for the game's player cards.",
+      "description": "Automatic portrait cut-outs with segmentation and face detection for Chek's player cards.",
       "keywords": [
         "rembg",
         "BiRefNet",
@@ -97,16 +117,20 @@
         "tool calling",
         "MCP",
         "multi-agent orchestration",
+        "RAG",
         "prompt engineering",
         "Claude",
         "GPT",
-        "text-to-speech"
+        "text-to-speech",
+        "quantization (GPTQ)"
       ]
     },
     {
       "name": "Machine learning",
       "keywords": [
         "numpy",
+        "PyTorch",
+        "XGBoost",
         "logistic regression",
         "recommender systems",
         "out-of-sample validation",

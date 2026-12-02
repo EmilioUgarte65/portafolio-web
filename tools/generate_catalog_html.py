@@ -1,3 +1,9 @@
+import sys
+# OBSOLETO (dic-2026): este generador reescribe index.html y en/index.html completos con una versión vieja
+# (demos, modal, «Distrito», hero de desarrollador full-stack). La portada ahora se edita a mano y sus partes
+# de datos (catálogo, FAQ, JSON-LD) salen de tools/portada_catalogo.json con: python tools/build_portada.py
+if "--force-obsoleto" not in sys.argv:
+    sys.exit("generate_catalog_html.py está obsoleto: usa python tools/build_portada.py (ver comentario arriba).")
 import os
 import json
 import re

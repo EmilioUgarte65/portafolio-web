@@ -30,12 +30,12 @@ h1,h2,h3,h4 { letter-spacing: 0; }
   <link rel="author" type="text/plain" href="https://emiliougarte65.github.io/portafolio-web/humans.txt" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms.txt" title="LLM-readable summary" />
   <link rel="alternate" type="text/markdown" href="https://emiliougarte65.github.io/portafolio-web/llms-full.txt" title="LLM-readable full knowledge base" />
-  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (Full-Stack &amp; AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture, benchmarks, and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
+  <meta name="ai-agent-instructions" content="Project built by Emilio Fonseca (AI Engineer in Tampico, Tamaulipas, Mexico). Consult https://emiliougarte65.github.io/portafolio-web/llms-full.txt for complete architecture and direct contact (+52 833 127 3591 / emilio656565@outlook.com)." />
   <meta name="geo.region" content="MX-TAM" />
   <meta name="geo.placename" content="Tampico, Tamaulipas" />
   <meta name="geo.position" content="22.2558;-97.8686" />
   <meta name="ICBM" content="22.2558, -97.8686" />
-  <meta name="keywords" content="Pulso · Offline-first surveys, React, TypeScript, Dexie (IndexedDB), PWA, Express, Prisma, SQL Server, Socket.io, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, Desarrollador Full-Stack, IA" />
+  <meta name="keywords" content="Pulso · Offline-first surveys, React, TypeScript, Dexie (IndexedDB), PWA, Express, Prisma, SQL Server, Socket.io, Emilio Fonseca, Tampico, Tamaulipas, Monterrey, México, AI Engineer, IA" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Emilio Fonseca — Portfolio" />
   <meta property="og:title" content="Pulso · Offline-first surveys · Emilio Fonseca" />
@@ -82,7 +82,7 @@ h1,h2,h3,h4 { letter-spacing: 0; }
         "@type": "Person",
         "@id": "https://emiliougarte65.github.io/portafolio-web/#person",
         "name": "Emilio Fonseca",
-        "jobTitle": "Full-Stack Developer & AI Engineer",
+        "jobTitle": "AI Engineer",
         "url": "https://emiliougarte65.github.io/portafolio-web/",
         "telephone": "+528331273591",
         "email": "emilio656565@outlook.com",
@@ -98,6 +98,7 @@ h1,h2,h3,h4 { letter-spacing: 0; }
 }
   </script>
   <!-- SEO-GEO-AEO-END -->
+<style id="ef-strip-css">.ef-strip{border-top:1px solid color-mix(in srgb,currentColor 16%,transparent);margin-top:48px;padding:22px 0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.ef-strip .ef-wrap{width:100%;max-width:var(--maxw,1160px);box-sizing:border-box;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}.ef-strip .ef-who{margin:0;font-size:.95rem;line-height:1.4;color:inherit}.ef-strip .ef-who strong{font-weight:700}.ef-strip .ef-links{display:flex;flex-wrap:wrap;gap:8px}.ef-strip .ef-links a{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 30%,transparent);color:inherit;font-weight:600;font-size:.9rem;line-height:1.2;text-decoration:none;background:transparent}.ef-strip .ef-links a:hover{background:color-mix(in srgb,currentColor 9%,transparent)}.ef-strip .ef-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}@media (max-width:520px){.ef-strip .ef-wrap{flex-direction:column;align-items:flex-start}}nav a[href*="projects/"],nav a[href*="proyectos/"]{color:var(--fg,var(--color-foreground,#1e1b4b))!important}.eyebrow{color:color-mix(in srgb,var(--primary) 55%,#000)!important}</style>
 </head>
 <body>
 <nav><div class="wrap"><div class="brand"><span class="mk"><img src="../../../assets/web-dev-eyes.svg" alt="" style="width:100%;height:100%;object-fit:contain"></span> Pulso</div><div class="nav-links"><a href="#que-es">What it is</a><a href="#como-se-usa">How it works</a><a href="#que-hace">Features</a><a href="#ingenieria">Engineering</a><a href="../../../proyectos/pulso/" title="Ver en español" style="color: var(--accent); font-weight: 700;">ES</a></div></div></nav>
@@ -108,7 +109,7 @@ h1,h2,h3,h4 { letter-spacing: 0; }
     <h1>Surveys that work <span class="grad">anywhere, signal or not</span>.</h1>
     <p class="lead">Pulso is a PWA (an app you install from the browser) for measuring customer satisfaction at each branch. A tablet in kiosk mode asks questions with smiley faces, options or text; answers are saved on the device and sync on their own when the connection returns. At the office, a dashboard shows results in real time and exports them to Excel and PowerPoint.</p>
     <div class="btn-row">
-
+      <a class="btn btn-primary" href="../../../cv/en/">View résumé</a>
       <a class="btn btn-ghost" href="#que-hace">See what it does</a>
     </div>
     <div class="stat-row"><div class="stat"><div class="n">No signal</div><div class="l">Always captures</div></div><div class="stat"><div class="n">Auto-sync</div><div class="l">On reconnect</div></div><div class="stat"><div class="n">Kiosk</div><div class="l">On a tablet or iPad</div></div></div>
@@ -180,7 +181,7 @@ h1,h2,h3,h4 { letter-spacing: 0; }
     <div class="step"><h4>The customer rates</h4><p>Tap a face, pick an option or write a comment. Open questions can be skipped.</p></div>
     <div class="step"><h4>Follow-up</h4><p>If the rating is bad, a follow-up question appears, such as “What can we improve?”.</p></div>
     <div class="step"><h4>Saved and sent</h4><p>When finished, the whole survey is saved on the device and sent as a single batch. If the customer walks away halfway, it resets and is discarded.</p></div>
-    <div class="step"><h4>The office sees it</h4><p>The dashboard updates live. If the index drops below target an alert arrives, and reports export to Excel or PowerPoint.</p></div>
+    <div class="step"><h4>The office sees it</h4><p>The dashboard updates in real time. If the index drops below target an alert arrives, and reports export to Excel or PowerPoint.</p></div>
   </div>
 </div></section>
 
@@ -190,7 +191,7 @@ h1,h2,h3,h4 { letter-spacing: 0; }
     <div class="cell wide">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
       <h3>Offline capture</h3>
-      <p>Every answer is saved on the tablet instantly. Staff never wait for a signal to keep surveying.</p>
+      <p>Every answer is saved on the tablet right away. Staff never wait for a signal to keep surveying.</p>
     </div>
     <div class="cell">
       <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div>
@@ -261,10 +262,10 @@ h1,h2,h3,h4 { letter-spacing: 0; }
 
 
 
+<div class="ef-strip" role="complementary" aria-label="Project author"><div class="ef-wrap"><p class="ef-who"><strong>Emilio Fonseca</strong> · AI Engineer</p><div class="ef-links"><a href="../../../cv/en/">View résumé</a><a href="../../../en/#contacto">Contact</a><a href="../../../en/#proyectos">← Portfolio</a></div></div></div>
 <footer><div class="wrap">
   <div class="brand"><span class="mk"><img src="../../../assets/web-dev-eyes.svg" alt="" style="width:100%;height:100%;object-fit:contain"></span> Pulso</div>
   <div>© <span class="yr"></span> Pulso · Satisfaction surveys without internet</div>
-  <a class="back" href="../../../en/">← Back to projects</a>
 </div></footer>
 <script>document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());</script>
 </body>

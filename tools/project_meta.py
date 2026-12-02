@@ -143,13 +143,13 @@ PROJECT_META = {
         "metric_en": "Validated JSON editing plans and a built-in critic that reviews every render"
     },
     "distrito": {
-        "cat": "hardware",
-        "cat_name_es": "3D, Videojuegos & Hardware",
-        "cat_name_en": "3D, Games & Hardware",
+        "cat": "ia",
+        "cat_name_es": "IA & Machine Learning",
+        "cat_name_en": "AI & Machine Learning",
         "demo_type": "showcase",
         "stack": ["Three.js", "Python", "PWA Offline", "SQLite", "RFM", "Machine Learning", "Blender", "Docker", "Playwright"],
-        "metric_es": "Mascota 3D, misiones y ligas; clientes priorizados con RFM y un modelo predictivo",
-        "metric_en": "3D pet, missions and leagues; customers ranked with RFM and a predictive model"
+        "metric_es": "Chek: misiones diarias desde el ERP, modelos predictivos y recomendación",
+        "metric_en": "Chek: daily missions from the ERP, predictive models and recommendations"
     },
     "ruta-clara": {
         "cat": "auto",
